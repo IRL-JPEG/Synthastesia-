@@ -10,8 +10,16 @@ $env:GIT_INDEX_FILE = $idx
 try {
     git read-tree HEAD
     $wavs = git ls-files --others --ignored --exclude-standard -- data | Where-Object { $_ -match '/samples/.*\.wav$' }
-    if ($wavs) { $wavs | git update-index --add --stdin }
+    if ($wavs) {
+        $list = Join-Path $env:TEMP "imago-heroku-wavs.txt"
+        [IO.File]::WriteAllLines($list, [string[]]$wavs)     # UTF-8 without BOM; piping into git loses paths in Windows PowerShell
+        git add -f --pathspec-from-file="$list"
+        if ($LASTEXITCODE -ne 0) { throw "git add of the sample files failed" }
+        Remove-Item $list
+    }
     $tree = git write-tree
+    $added = @(git ls-files -- data | Where-Object { $_ -match '/samples/.*\.wav$' }).Count
+    if ($added -lt @($wavs).Count) { throw "only $added of $(@($wavs).Count) sample files made it into the deploy" }
     $head = git rev-parse --short HEAD
     $commit = git commit-tree $tree -p HEAD -m "Heroku deploy of $head with $(@($wavs).Count) sample files"
 } finally {
