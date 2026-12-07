@@ -1,0 +1,16 @@
+{
+ "name": "crash-take2-12173",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different crash cymbal one-shots played one at a time, each followed by a second of silence. Sound source: a reversed, filtered soft crash with a long tunnel reverb tail, used as a transition. Each is one splash that fades. Production: In the style of Four Tet and Floating Points-style playful, rounded UK house and broken beat; Darkstar and Hyperdub-style wistful, glitchy 2-step. Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "1891828335",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "crash",
+ "take": 2,
+ "seconds": 4.4,
+ "credits": 8,
+ "job": "7d158a58e03e2f9875b151d39d62ac8f1801f1c8f5ef437aa0206104b397d204"
+}

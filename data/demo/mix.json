@@ -1,0 +1,58 @@
+{
+ "t1": {
+  "v": 1,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "synth",
+  "vk": "7f55ddba:cc1b763d"
+ },
+ "t2": {
+  "v": 1,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "synth",
+  "vk": "7f55ddba:cc1b763d"
+ },
+ "t3": {
+  "v": 1,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:synth_bass_2",
+  "vk": "7f55ddba:cc1b763d"
+ },
+ "t4": {
+  "v": 1,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:acoustic_grand_piano",
+  "vk": "7f55ddba:cc1b763d"
+ },
+ "t5": {
+  "v": 1,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:pad_2_warm",
+  "vk": "7f55ddba:cc1b763d"
+ },
+ "t6": {
+  "v": 1,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:pizzicato_strings",
+  "vk": "7f55ddba:cc1b763d"
+ },
+ "t7": {
+  "v": 1,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:lead_1_square",
+  "vk": "7f55ddba:cc1b763d"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "lead": [
+  {
+   "id": "lead/1/1",
+   "voice": "lead",
+   "take": 1,
+   "n": 1,
+   "url": "hits/lead/take1-1.wav",
+   "root": 80.03,
+   "seconds": 1.472,
+   "centroid_hz": 943,
+   "sounds_like": "tonal"
+  },
+  {
+   "id": "lead/2/1",
+   "voice": "lead",
+   "take": 2,
+   "n": 1,
+   "url": "hits/lead/take2-1.wav",
+   "root": 78.77,
+   "seconds": 0.094,
+   "centroid_hz": 478,
+   "sounds_like": "tonal"
+  }
+ ]
+}

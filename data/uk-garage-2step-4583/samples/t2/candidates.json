@@ -1,0 +1,38 @@
+{
+ "bass": [
+  {
+   "id": "bass/1/1",
+   "voice": "bass",
+   "take": 1,
+   "n": 1,
+   "url": "hits/bass/take1-1.wav",
+   "root": 42.23,
+   "seconds": 0.128,
+   "centroid_hz": 55,
+   "sounds_like": "kick",
+   "src": "library/bass-take1-44801/output.wav",
+   "start": 0.001,
+   "end": 0.1293,
+   "tonal": true,
+   "prompt": "TrackType: SFX, a single bass note one-shot, played once and then silence. Sound source: a dark, growling reese bass built from detuned sawtooth oscillators, slowly filtered and phased in the style of mid-90s Metalheadz drum and bass. It is one held for two seconds note on the pitch F. Production: 1990s rave-era hardware sound: sampled breaks and an E-mu SP-1200 or Akai S950 grit, 909 and 808 drum machines, tape saturation, spring and plate reverb with huge concrete-hall decay, dub-style delay throws, dark low-passed filtering, dry close sounds against a wide wet room tail.. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+   "rid": "81db72da"
+  },
+  {
+   "id": "bass/2/1",
+   "voice": "bass",
+   "take": 2,
+   "n": 1,
+   "url": "hits/bass/take2-1.wav",
+   "root": 40.77,
+   "seconds": 0.296,
+   "centroid_hz": 441,
+   "sounds_like": "kick",
+   "src": "library/bass-take2-83262/output.wav",
+   "start": 0.0,
+   "end": 0.296,
+   "tonal": true,
+   "prompt": "TrackType: SFX, a single bass note one-shot, played once and then silence. Sound source: a rounded, slightly wobbly mid-bass in the style of a Reese-lite, softly filtered, with fast 2-step-style note stabs. It is one held for two seconds note on the pitch F. Production: In the style of Four Tet and Floating Points-style playful, rounded UK house and broken beat; Darkstar and Hyperdub-style wistful, glitchy 2-step. Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+   "rid": "4353e484"
+  }
+ ]
+}

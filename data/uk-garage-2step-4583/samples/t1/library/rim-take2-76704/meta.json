@@ -1,0 +1,16 @@
+{
+ "name": "rim-take2-76704",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different rimshot one-shots played one at a time, each followed by a second of silence. Sound source: a small, dry wooden rimshot with a clicky transient, from a 90s drum machine. Each is one dry click. Production: In the style of Four Tet and Floating Points-style playful, rounded UK house and broken beat; Darkstar and Hyperdub-style wistful, glitchy 2-step. Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "1064949560",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "rim",
+ "take": 2,
+ "seconds": 4.0,
+ "credits": 8,
+ "job": "d65aada988496afdefedacad3027e306108e56d25538e49ee3468f0d27be3870"
+}

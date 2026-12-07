@@ -1,0 +1,16 @@
+{
+ "name": "bass-take2-63169",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, a single bass note one-shot, played once and then silence. Sound source: a filtered disco bass guitar played with a pick. It is one held for two seconds note on the pitch F. Production: French touch: sampled from a late-1970s disco record, low-pass filtered, side-chain pumped, warm tape saturation, a little vinyl crackle. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "3",
+ "seed": "861139138",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "bass",
+ "take": 2,
+ "seconds": 3.7,
+ "credits": 8,
+ "job": "15bb2b464b0a6ee8f0807e125c75538592b49c0d7701ee96b5224d38aaa525dd"
+}

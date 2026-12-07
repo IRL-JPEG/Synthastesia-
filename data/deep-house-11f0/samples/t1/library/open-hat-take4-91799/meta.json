@@ -1,0 +1,16 @@
+{
+ "name": "open hat-take4-91799",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different open hi-hat one-shots played one at a time, each followed by a second of silence. Sound source: a short, airy open hat from a classic drum machine, with a gentle decay that gets choked by the next closed hat. Each is one short sizzle that fades. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "654784335",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "open hat",
+ "take": 4,
+ "seconds": 5.6,
+ "credits": 8,
+ "job": "88fbe8161b4f6c074af0116ab405a0070d587d018d80f4ac19803c5237d42700"
+}

@@ -1,0 +1,16 @@
+{
+ "name": "snare-take2-21058",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different snare drum one-shots played one at a time, each followed by a second of silence. Sound source: a tight, snappy garage snare with a short, bright plate reverb tail, layered with a soft, papery rimshot transient. Each is one sharp crack. Production: In the style of Four Tet and Floating Points-style playful, rounded UK house and broken beat; Darkstar and Hyperdub-style wistful, glitchy 2-step. Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "227013455",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "snare",
+ "take": 2,
+ "seconds": 4.0,
+ "credits": 8,
+ "job": "d3edbe221918024832fa28d590df0460d7a7be01b63e19af83890cf5ca448b33"
+}

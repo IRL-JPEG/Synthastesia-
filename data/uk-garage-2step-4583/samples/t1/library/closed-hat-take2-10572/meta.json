@@ -1,0 +1,16 @@
+{
+ "name": "closed hat-take2-10572",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different closed hi-hat one-shots played one at a time, each followed by a second of silence. Sound source: a crisp, thin, ticking hi-hat with a slight swing, from a sampled 909-style closed hat, high-passed. Each is one tight tick with a very fast decay. Production: In the style of Four Tet and Floating Points-style playful, rounded UK house and broken beat; Darkstar and Hyperdub-style wistful, glitchy 2-step. Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "3754099846",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "closed hat",
+ "take": 2,
+ "seconds": 5.9,
+ "credits": 8,
+ "job": "5120ea8368373218c8569dfe77952474a08b8f905aecb642ac5732315a511c4b"
+}

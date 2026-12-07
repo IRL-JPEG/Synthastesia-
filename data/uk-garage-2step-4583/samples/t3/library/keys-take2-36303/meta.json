@@ -1,0 +1,16 @@
+{
+ "name": "keys-take2-36303",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, a single keyboard note one-shot, played once and then silence. Sound source: a mellow Rhodes-style electric piano with soft chorus and tape wobble, playing minor 9th chords in a small, dry room. It is one short note on the pitch C#. Production: In the style of Four Tet and Floating Points-style playful, rounded UK house and broken beat; Darkstar and Hyperdub-style wistful, glitchy 2-step. Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "3",
+ "seed": "4233536596",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "keys",
+ "take": 2,
+ "seconds": 3.8,
+ "credits": 8,
+ "job": "bbfa3e137759e5c1809269346590bd722e8390e1344345a4a3fa3196ed7beb24"
+}

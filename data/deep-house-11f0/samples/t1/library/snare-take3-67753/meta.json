@@ -1,0 +1,16 @@
+{
+ "name": "snare-take3-67753",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different snare drum one-shots played one at a time, each followed by a second of silence. Sound source: a crisp sampled breakbeat snare, like an Amen-style or Funky Drummer break snare, with a short bright room tail. Each is one sharp crack. Production: Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "3917926124",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "snare",
+ "take": 3,
+ "seconds": 5.1,
+ "credits": 8,
+ "job": "c366fb8005827f54b84c4e891f036dadb9ae8d7034caecc45d738c9743bdce25"
+}

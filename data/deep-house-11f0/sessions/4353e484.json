@@ -1,0 +1,105 @@
+{
+ "focus": [],
+ "prompts": [
+  {
+   "track": "Drums",
+   "voice": "clap",
+   "source": "a layered, slightly smeared clap with a dry body and a short, cold, tiled-room reverb, sitting off the grid",
+   "prompt": "TrackType: SFX, 4 different hand clap one-shots played one at a time, each followed by a second of silence. Sound source: a layered, slightly smeared clap with a dry body and a short, cold, tiled-room reverb, sitting off the grid. Each is one tight clap. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated samples for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Drums",
+   "voice": "closed hat",
+   "source": "a crisp, thin, ticking hi-hat with a slight swing, from a sampled 909-style closed hat, high-passed",
+   "prompt": "TrackType: SFX, 4 different closed hi-hat one-shots played one at a time, each followed by a second of silence. Sound source: a crisp, thin, ticking hi-hat with a slight swing, from a sampled 909-style closed hat, high-passed. Each is one tight tick with a very fast decay. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated samples for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Drums",
+   "voice": "crash",
+   "source": "a reversed, filtered soft crash with a long tunnel reverb tail, used as a transition",
+   "prompt": "TrackType: SFX, 4 different crash cymbal one-shots played one at a time, each followed by a second of silence. Sound source: a reversed, filtered soft crash with a long tunnel reverb tail, used as a transition. Each is one splash that fades. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated samples for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Drums",
+   "voice": "kick",
+   "source": "a soft, round 2-step garage kick with a short sine thump, sampled from a vintage drum machine and lightly saturated",
+   "prompt": "TrackType: SFX, 4 different kick drum one-shots played one at a time, each followed by a second of silence. Sound source: a soft, round 2-step garage kick with a short sine thump, sampled from a vintage drum machine and lightly saturated. Each is one low thump with a fast attack. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated samples for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Drums",
+   "voice": "open hat",
+   "source": "a short, airy open hat from a classic drum machine, with a gentle decay that gets choked by the next closed hat",
+   "prompt": "TrackType: SFX, 4 different open hi-hat one-shots played one at a time, each followed by a second of silence. Sound source: a short, airy open hat from a classic drum machine, with a gentle decay that gets choked by the next closed hat. Each is one short sizzle that fades. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated samples for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Drums",
+   "voice": "rim",
+   "source": "a small, dry wooden rimshot with a clicky transient, from a 90s drum machine",
+   "prompt": "TrackType: SFX, 4 different rimshot one-shots played one at a time, each followed by a second of silence. Sound source: a small, dry wooden rimshot with a clicky transient, from a 90s drum machine. Each is one dry click. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated samples for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Drums",
+   "voice": "shaker",
+   "source": "a fast, soft, felt-like shaker with a swung 16th-note feel, close-miked and dry",
+   "prompt": "TrackType: SFX, 4 different shaker one-shots played one at a time, each followed by a second of silence. Sound source: a fast, soft, felt-like shaker with a swung 16th-note feel, close-miked and dry. Each is one short shake. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated samples for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Drums",
+   "voice": "snare",
+   "source": "a tight, snappy garage snare with a short, bright plate reverb tail, layered with a soft, papery rimshot transient",
+   "prompt": "TrackType: SFX, 4 different snare drum one-shots played one at a time, each followed by a second of silence. Sound source: a tight, snappy garage snare with a short, bright plate reverb tail, layered with a soft, papery rimshot transient. Each is one sharp crack. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated samples for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Bass",
+   "voice": "bass",
+   "source": "a rounded, slightly wobbly mid-bass in the style of a Reese-lite, softly filtered, with fast 2-step-style note stabs",
+   "prompt": "TrackType: SFX, a single bass note one-shot, played once and then silence. Sound source: a rounded, slightly wobbly mid-bass in the style of a Reese-lite, softly filtered, with fast 2-step-style note stabs. It is one held for two seconds note on the pitch D. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated sample for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Rhodes",
+   "voice": "keys",
+   "source": "a mellow Rhodes-style electric piano with soft chorus and tape wobble, playing minor 9th chords in a small, dry room",
+   "prompt": "TrackType: SFX, a single keyboard note one-shot, played once and then silence. Sound source: a mellow Rhodes-style electric piano with soft chorus and tape wobble, playing minor 9th chords in a small, dry room. It is one short note on the pitch E. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated sample for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Pad",
+   "voice": "pad",
+   "source": "a wide, cold, glassy analogue-style string pad with a slow filter sweep and a long tiled-hall reverb, as in post-dubstep",
+   "prompt": "TrackType: SFX, a single pad note one-shot, played once and then silence. Sound source: a wide, cold, glassy analogue-style string pad with a slow filter sweep and a long tiled-hall reverb, as in post-dubstep. It is one held for two seconds note on the pitch F. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated sample for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Vocal hook",
+   "voice": "vocal",
+   "source": "a pitched-up, formant-shifted, chopped female R&B vocal sample with breathy 'ooh' and 'ah' syllables, drenched in reverb",
+   "prompt": "TrackType: SFX, a single sung vocal note one-shot, played once and then silence. Sound source: a pitched-up, formant-shifted, chopped female R&B vocal sample with breathy 'ooh' and 'ah' syllables, drenched in reverb. It is one held for two seconds note on the pitch F#. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated sample for a sampler, no music, no rhythm, no other instruments."
+  }
+ ],
+ "production": "Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.",
+ "deck": [
+  "29d89875"
+ ],
+ "picks": {
+  "t1": {
+   "clap": "clap/1/7",
+   "closed hat": "closed hat/1/4",
+   "crash": "crash/1/2",
+   "kick": "kick/1/6",
+   "open hat": "open hat/1/1",
+   "rim": "rim/1/3",
+   "shaker": "shaker/1/15",
+   "snare": "snare/1/7"
+  },
+  "t3": {
+   "keys": "keys/1/1"
+  },
+  "t4": {
+   "pad": "pad/1/1"
+  },
+  "t5": {
+   "vocal": "vocal/1/1"
+  },
+  "t2": {
+   "bass": "bass/1/1"
+  }
+ }
+}

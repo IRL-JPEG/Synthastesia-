@@ -1,0 +1,16 @@
+{
+ "name": "vocal-take3-690",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, a single sung vocal note one-shot, played once and then silence. Sound source: a breathy, intimate, chopped and pitch-shifted female soul vocal sample, 'ooh' and 'ah' phrases with reverb and delay, UK garage style. It is one held for two seconds note on the pitch E. Production: Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "3",
+ "seed": "360384902",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "vocal",
+ "take": 3,
+ "seconds": 4.8,
+ "credits": 8,
+ "job": "b860db1984bc293b5c0499858d4d01a584370308e910b4aa1cfccd0155ef1a0b"
+}

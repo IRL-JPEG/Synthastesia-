@@ -1,0 +1,42 @@
+{
+ "t1": {
+  "v": 2,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "kit:909",
+  "vk": "9e35984c:6ad64416"
+ },
+ "t2": {
+  "v": 2,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:synth_bass_1",
+  "vk": "9e35984c:6ad64416"
+ },
+ "t3": {
+  "v": 2,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:pad_3_polysynth",
+  "vk": "9e35984c:6ad64416"
+ },
+ "t4": {
+  "v": 2,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:lead_2_sawtooth",
+  "vk": "9e35984c:6ad64416"
+ },
+ "t5": {
+  "v": 2,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:pad_1_new_age",
+  "vk": "9e35984c:6ad64416"
+ }
+}

@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+wsim-tools/
+*.tmp
+
+# Kept out of GitHub (too big / not ours to publish). tools/deploy_heroku.ps1 still sends the sample audio to Heroku.
+data/**/samples/**/*.wav
+covers/covers/

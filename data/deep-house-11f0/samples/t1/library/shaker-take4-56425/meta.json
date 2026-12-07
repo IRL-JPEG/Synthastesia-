@@ -1,0 +1,16 @@
+{
+ "name": "shaker-take4-56425",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different shaker one-shots played one at a time, each followed by a second of silence. Sound source: a fast, soft, felt-like shaker with a swung 16th-note feel, close-miked and dry. Each is one short shake. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "2071377605",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "shaker",
+ "take": 4,
+ "seconds": 4.1,
+ "credits": 8,
+ "job": "021a228c64f73e8af7da8002a45e81ec9af6a88a7872d32ad938c45d5a9ff8a1"
+}

@@ -1,0 +1,16 @@
+{
+ "name": "lead-take1-98096",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, a single lead synth note one-shot, played once and then silence. Sound source: a sparse, mournful analogue synth lead, a single filtered square wave with slow vibrato and heavy delay, drifting in the distance. It is one short note on the pitch D#. Production: 1990s rave-era hardware sound: sampled breaks and an E-mu SP-1200 or Akai S950 grit, 909 and 808 drum machines, tape saturation, spring and plate reverb with huge concrete-hall decay, dub-style delay throws, dark low-passed filtering, dry close sounds against a wide wet room tail.. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "3",
+ "seed": "2774096495",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "lead",
+ "take": 1,
+ "seconds": 4.3,
+ "credits": 8,
+ "job": "8d877376755b54e4a25d5099bea7990ccc0b338ea7aa9bc361b6919c344946e7"
+}

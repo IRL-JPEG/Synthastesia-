@@ -1,0 +1,26 @@
+{
+ "t1": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false
+ },
+ "t2": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false
+ },
+ "t3": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false
+ },
+ "t4": {
+  "v": 0,
+  "s": "synth",
+  "m": true,
+  "so": false
+ }
+}

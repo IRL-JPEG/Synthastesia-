@@ -1,0 +1,16 @@
+{
+ "name": "clap-take2-37081",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different hand clap one-shots played one at a time, each followed by a second of silence. Sound source: a layered, slightly smeared clap with a dry body and a short, cold, tiled-room reverb, sitting off the grid. Each is one tight clap. Production: In the style of Four Tet and Floating Points-style playful, rounded UK house and broken beat; Darkstar and Hyperdub-style wistful, glitchy 2-step. Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "2369474816",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "clap",
+ "take": 2,
+ "seconds": 5.6,
+ "credits": 8,
+ "job": "69f805a9bd0d022b83a398e21fb340ff0dca49263b744fc5647a8b4a57bde71e"
+}

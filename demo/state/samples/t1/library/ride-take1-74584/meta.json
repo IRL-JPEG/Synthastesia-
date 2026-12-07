@@ -1,0 +1,16 @@
+{
+ "name": "ride-take1-74584",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different ride cymbal one-shots played one at a time, each followed by a second of silence. Sound source: a dark jazz ride cymbal played with a soft stick. Each is one clear ping. Production: French touch: sampled from a late-1970s disco record, low-pass filtered, side-chain pumped, warm tape saturation, a little vinyl crackle. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "2063867657",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "ride",
+ "take": 1,
+ "seconds": 4.7,
+ "credits": 8,
+ "job": "54c1aac5a2663fbe55f994727ce9ca9e6be615fd16b0398313d70b21630072ac"
+}

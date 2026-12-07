@@ -1,0 +1,19 @@
+{
+ "grid": "keep",
+ "grid_bpm": 88,
+ "offset_s": 0.1562,
+ "play_bpm": 88,
+ "start_bar": 0,
+ "bars": 8,
+ "tighten": false,
+ "level": true,
+ "roles": {
+  "t1": "sub"
+ },
+ "keep": [
+  "t1"
+ ],
+ "names": {
+  "t1": "Track 1"
+ }
+}

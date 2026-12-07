@@ -1,0 +1,30 @@
+{
+ "t3": {
+  "v": 0,
+  "s": "synth",
+  "m": true,
+  "so": false,
+  "base": "kit:jungle"
+ },
+ "t5": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:electric_guitar_clean"
+ },
+ "t6": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:synth_bass_2"
+ },
+ "t7": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:pizzicato_strings"
+ }
+}

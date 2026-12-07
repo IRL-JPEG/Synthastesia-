@@ -1,0 +1,38 @@
+{
+ "t1": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "kit:909",
+  "map": {}
+ },
+ "t2": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": true,
+  "base": "inst:electric_bass_finger"
+ },
+ "t3": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": true,
+  "base": "inst:drawbar_organ"
+ },
+ "t4": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": true,
+  "base": "inst:pad_2_warm"
+ },
+ "t5": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": true,
+  "base": "inst:voice_oohs"
+ }
+}

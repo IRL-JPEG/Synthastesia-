@@ -1,0 +1,16 @@
+{
+ "name": "bass-take4-71645",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, a single bass note one-shot, played once and then silence. Sound source: a rounded, slightly wobbly mid-bass in the style of a Reese-lite, softly filtered, with fast 2-step-style note stabs. It is one held for two seconds note on the pitch D. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "3",
+ "seed": "4179959021",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "bass",
+ "take": 4,
+ "seconds": 3.5,
+ "credits": 8,
+ "job": "f576663e2627a61d7d5271665907e6c5dcfec597daa4a8e62eee0528a541a25d"
+}

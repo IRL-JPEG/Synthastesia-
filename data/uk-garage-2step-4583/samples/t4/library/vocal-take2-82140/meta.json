@@ -1,0 +1,16 @@
+{
+ "name": "vocal-take2-82140",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, a single sung vocal note one-shot, played once and then silence. Sound source: a pitched-up, formant-shifted, chopped female R&B vocal sample with breathy 'ooh' and 'ah' syllables, drenched in reverb. It is one held for two seconds note on the pitch D#. Production: In the style of Four Tet and Floating Points-style playful, rounded UK house and broken beat; Darkstar and Hyperdub-style wistful, glitchy 2-step. Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "3",
+ "seed": "746997911",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "vocal",
+ "take": 2,
+ "seconds": 3.5,
+ "credits": 8,
+ "job": "3061c87ca17c28b80567c8df12a272adba27d2ded7bff5e3ab4d2e410ffc3b76"
+}

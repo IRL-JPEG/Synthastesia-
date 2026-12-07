@@ -1,0 +1,16 @@
+{
+ "name": "kick-take1-75226",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different kick drum one-shots played one at a time, each followed by a second of silence. Sound source: a filtered disco kick drum sampled from a 1978 Paris disco record. Each is one low thump with a fast attack. Production: French touch: sampled from a late-1970s disco record, low-pass filtered, side-chain pumped, warm tape saturation, a little vinyl crackle. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "1986097535",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "kick",
+ "take": 1,
+ "seconds": 4.2,
+ "credits": 8,
+ "job": "dd92da0ddb169ae601e1012d6f92a934b23593cc3b23cd08dc0a093f29131c5a"
+}

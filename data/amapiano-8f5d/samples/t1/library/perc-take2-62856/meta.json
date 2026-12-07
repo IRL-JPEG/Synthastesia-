@@ -1,0 +1,16 @@
+{
+ "name": "perc-take2-62856",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different percussion hit one-shots played one at a time, each followed by a second of silence. Sound source: a percussion hit. Each is one short hit. Production: French touch: sampled from a late-1970s disco record, low-pass filtered, side-chain pumped, warm tape saturation, a little vinyl crackle. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "4250917708",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "perc",
+ "take": 2,
+ "seconds": 5.3,
+ "credits": 8,
+ "job": "ae48971a1ed6a76507aac00feb1d37124f0c8d09af34bd89c1c84f57b616d263"
+}

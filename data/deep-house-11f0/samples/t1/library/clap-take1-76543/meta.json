@@ -1,0 +1,16 @@
+{
+ "name": "clap-take1-76543",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different hand clap one-shots played one at a time, each followed by a second of silence. Sound source: a clap. Each is one tight clap. Production: French touch: sampled from a late-1970s disco record, low-pass filtered, side-chain pumped, warm tape saturation, a little vinyl crackle. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "3047122701",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "clap",
+ "take": 1,
+ "seconds": 7.1,
+ "credits": 8,
+ "job": "69496ad9a2a7250ab6830f4ad1a9523f70e2916f0bd8af927426df4c69e949e9"
+}

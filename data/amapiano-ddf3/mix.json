@@ -1,0 +1,37 @@
+{
+ "t1": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "kit:808"
+ },
+ "t2": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:synth_bass_1"
+ },
+ "t3": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:electric_piano_1"
+ },
+ "t4": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:pad_2_warm"
+ },
+ "t5": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:flute"
+ }
+}

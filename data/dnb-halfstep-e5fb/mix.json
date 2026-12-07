@@ -1,0 +1,42 @@
+{
+ "t1": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "kit:909",
+  "vk": null
+ },
+ "t2": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "synth",
+  "vk": null
+ },
+ "t3": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "synth",
+  "vk": null
+ },
+ "t4": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:pad_3_polysynth",
+  "vk": null
+ },
+ "t5": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:kalimba",
+  "vk": null
+ }
+}

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "deep-house-122-am",
+  "name": "Deep house",
+  "bpm": 122,
+  "key": "A minor",
+  "about": "Am9, Fmaj9, Dm9, Em7 twice. Four to the floor, swung 16th hats, a rolling bass that dodges the kick, offbeat Rhodes stabs and a vocal hook that arrives in bar 5.",
+  "tracks": [
+   "Drums (drums)",
+   "Bass (bass)",
+   "Rhodes (keys)",
+   "Pad (pad)",
+   "Vocal hook (vocal)"
+  ]
+ },
+ {
+  "id": "piano-house-124-g",
+  "name": "Piano house",
+  "bpm": 124,
+  "key": "G major",
+  "about": "Em7, Cmaj7, G, D: the classic vi, IV, I, V lift. Off-beat octave bass, a 90s piano riff, strings, a choir top line, ride and crash for the second half and a snare roll into the loop.",
+  "tracks": [
+   "Drums (drums)",
+   "Piano (keys)",
+   "Bass (bass)",
+   "Strings (pad)",
+   "Choir (vocal)"
+  ]
+ },
+ {
+  "id": "uk-garage-2step-132-fm",
+  "name": "UK garage 2-step",
+  "bpm": 132,
+  "key": "F minor",
+  "about": "Fm9, Dbmaj9, Bbm9, C7. Skippy two-step kicks, snare and clap on 2 and 4, shuffled hats and rims, a syncopated organ bass, swung Rhodes stabs and chopped vocal pickups.",
+  "tracks": [
+   "Drums (drums)",
+   "Organ bass (bass)",
+   "Stabs (keys)",
+   "Vocal chops (vocal)",
+   "Pad (pad)"
+  ]
+ },
+ {
+  "id": "dnb-halfstep-172-dm",
+  "name": "DnB halfstep",
+  "bpm": 172,
+  "key": "D minor",
+  "about": "Dm, Dm, Bb, A, Dm, Dm, Gm, A at half time: one snare a bar on beat 3, heavy space. Sub under the kicks, a reese an octave up with filter wobbles in bars 3-4 and 7-8, a dark pad and sparse kalimba pings.",
+  "tracks": [
+   "Drums (drums)",
+   "Sub (sub)",
+   "Reese (bass)",
+   "Dark pad (pad)",
+   "Pings (pluck)"
+  ]
+ },
+ {
+  "id": "techno-130-am",
+  "name": "Rolling techno",
+  "bpm": 130,
+  "key": "A minor",
+  "about": "One chord, all motion. Kick, offbeat hats, accented 16ths and a dotted-8th rim against the grid. A rumble bass between the kicks, a dub stab whose filter opens over eight bars, and an acid line from bar 3.",
+  "tracks": [
+   "Drums (drums)",
+   "Rumble (bass)",
+   "Dub stab (keys)",
+   "Acid (lead)",
+   "Atmos (pad)"
+  ]
+ },
+ {
+  "id": "amapiano-112-gm",
+  "name": "Amapiano",
+  "bpm": 112,
+  "key": "G minor",
+  "about": "Gm9, Cm9, Ebmaj9, D7#9 twice. A soft four-on-the-floor, busy accented shakers, wood and rim percussion, the syncopated log drum bass, jazzy Rhodes chords, a warm pad and a flute line in the second half.",
+  "tracks": [
+   "Drums (drums)",
+   "Log drum (bass)",
+   "Rhodes (keys)",
+   "Pad (pad)",
+   "Flute (lead)"
+  ]
+ }
+]

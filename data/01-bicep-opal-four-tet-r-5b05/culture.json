@@ -1,0 +1,178 @@
+{
+ "reading": {
+  "seen": "A pixel-art game logo reading 'STUFF RUMBLE' with letters made of cloth, rusty metal, cheese, orange fur and Lego bricks, piled with kitchen tools, pizza, headphones, a speaker and a Rubik's cube, above a rusty CRT television with a glowing neon-purple screen, all on a flat green background.",
+  "refs": [
+   "16-bit and 8-bit console game soundtracks (SNES and Sega Mega Drive FM chiptune)",
+   "Arcade party-brawler game menus and boss-fight themes",
+   "Neon synthwave and vaporwave CRT aesthetic",
+   "Late-2000s UK fun, bouncy liquid and jump-up drum and bass (Hospital and Ram-style, Danny Byrd, Sub Focus)",
+   "Bitcrushed game-sample breakbeat and electro house (Fox Stevenson, Modestep era)",
+   "Squarepusher-style playful IDM breakbeats with tracker-module energy"
+  ],
+  "evidence_used": "I leaned on Sub Focus, Danny Byrd, Fox Stevenson and Squarepusher, since they match the playful, colourful, game-like energy in a drum and bass setting; I ignored Amanda Wilson (vocal house), Shystie (grime) and Borgore and The Algorithm (heavy dubstep and metal-leaning) because nothing in the photo suggests vocals or aggression.",
+  "sound_description": "Playful, bouncy, happy drum and bass with chiptune and 8-bit video game synths, electro house and liquid funk influences, breakbeat energy, retro arcade melodies and a fun, colourful, nostalgic mood.",
+  "production": "Late-2000s UK drum and bass meets 16-bit console audio: tight, punchy and compressed, with slight bitcrushing and a 22 kHz sample-rate crunch on the top end, FM chip synth tones from a Yamaha YM2612, short dry rooms with a touch of CRT-style analogue warmth, and sidechain pumping.",
+  "roles": {
+   "clap": "a layered 8-bit arcade clap made from a short noise burst and a snappy sampled hand clap, bitcrushed, in a dry tiny room",
+   "closed hat": "a tight closed hi-hat from a Sega Mega Drive PSG noise channel, very short and metallic with a slight bitcrush",
+   "kick": "a punchy D&B kick that combines a Roland TR-909 style thump with a short 16-bit game sound-effect pitch drop, tight and sub-heavy",
+   "open hat": "a sizzling open hat made of filtered white noise from an NES-style noise channel with a quick decay, slightly crunchy",
+   "snare": "a crisp, cracking D&B snare layering a Amen-style sampled break snare with a chiptune noise burst, bright and compressed",
+   "lead": "a bright square and pulse wave chiptune lead with fast vibrato and arpeggio, like a SNES platformer theme, doubled by an FM bell tone",
+   "bass": "a rolling liquid-funk sub bass, a clean sine with a slightly gritty saw-wave layer, sidechained and tight, with a bouncy Reese-style mid growl",
+   "pluck": "a short plucky FM synth note from a Yamaha YM2612 chip, glassy and marimba-like, with 8-bit bleeps and quick decay"
+  },
+  "rewrite_brief": "Make the rhythm bouncy and playful, with syncopated two-step drum and bass breaks, ghost-note snare fills and short stutter edits, as in a boss-fight loop. Use major or Mixolydian harmony with catchy arpeggiated chiptune hooks, medium-high density with call-and-response between lead and pluck, and a clear arcade-style structure of intro, build, drop and a bright 8-bar loop."
+ },
+ "covers": {
+  "available": true,
+  "covers_indexed": 322,
+  "baseline_sim": 0.2,
+  "neighbours": [
+   {
+    "artist": "Riva Starr",
+    "album": "Bubble",
+    "year": "2008",
+    "sim": 0.451,
+    "cover": "https://coverartarchive.org/release-group/6fa013e0-b5af-4a7f-9a26-5d9e77160519/front-250",
+    "tags": "big beat, dance, electronica, techno, house, breakbeat, electro, alternative"
+   },
+   {
+    "artist": "Sub Focus",
+    "album": "Sub Focus",
+    "year": "2009",
+    "sim": 0.437,
+    "cover": "https://coverartarchive.org/release-group/5fc4e84f-d097-493e-acb0-1dc4a102d349/front-250",
+    "tags": "drum and bass, electro house, drum n bass, dubstep, breakbeat, drum  bass, drum 'n' bass, liquid funk"
+   },
+   {
+    "artist": "Amanda Wilson",
+    "album": "Keep This Fire Burning",
+    "year": "2008",
+    "sim": 0.366,
+    "cover": "https://coverartarchive.org/release-group/9e06cfee-0487-4e16-a67e-b1be3976513b/front-250",
+    "tags": "dance, house, electronica, club, vocal house, funky house, house society, female vocalists"
+   },
+   {
+    "artist": "Fox Stevenson",
+    "album": "Anyone Out There EP",
+    "year": "2013",
+    "sim": 0.348,
+    "cover": "https://coverartarchive.org/release-group/92fa5367-4df9-48e4-b981-aee8e462240d/front-250",
+    "tags": "dubstep, electro house"
+   },
+   {
+    "artist": "Drumattic Twins",
+    "album": "Drumattical",
+    "year": "2002",
+    "sim": 0.348,
+    "cover": "https://coverartarchive.org/release-group/a5cf62c5-c910-37bf-946b-34057e0343ea/front-250",
+    "tags": "dance, breakbeat"
+   },
+   {
+    "artist": "Danny Byrd",
+    "album": "Supersized",
+    "year": "2008",
+    "sim": 0.339,
+    "cover": "https://coverartarchive.org/release-group/a14b52e0-eb1d-3542-b8fc-d8f77aaea58d/front-250",
+    "tags": "drum and bass, uk garage, liquid funk, drum n bass, happy, drum  bass, garage, electronica"
+   },
+   {
+    "artist": "The Algorithm",
+    "album": "Trojans",
+    "year": "2012",
+    "sim": 0.337,
+    "cover": "https://coverartarchive.org/release-group/57968677-1bc2-4ca5-9efb-3ce9986e70a5/front-250",
+    "tags": "trance music, dubstep"
+   },
+   {
+    "artist": "Squarepusher",
+    "album": "Conumber E:P",
+    "year": "1995",
+    "sim": 0.334,
+    "cover": "https://coverartarchive.org/release-group/5e2b5f10-48d9-3094-839c-c1ec0e9733bf/front-250",
+    "tags": "breakbeat, ambient music, idm, electronica, experimental, drum and bass, drum n bass, ambient"
+   },
+   {
+    "artist": "Shystie",
+    "album": "Pink Mist",
+    "year": "2013",
+    "sim": 0.334,
+    "cover": "https://coverartarchive.org/release-group/b2c7bddb-e775-480b-89ee-23e7f55796b3/front-250",
+    "tags": "uk garage, hip hop music, grime, rap, uk grime, female vocalist, hip hop, great britain"
+   },
+   {
+    "artist": "Modestep",
+    "album": "Evolution Theory",
+    "year": "2013",
+    "sim": 0.334,
+    "cover": "https://coverartarchive.org/release-group/7e02c366-6719-4af7-81a3-48936d90f527/front-250",
+    "tags": "dubstep, hard rock"
+   },
+   {
+    "artist": "The Prodigy",
+    "album": "Experience",
+    "year": "1992",
+    "sim": 0.333,
+    "cover": "https://coverartarchive.org/release-group/a3f046a8-8edd-3b8c-bb51-112950b0839c/front-250",
+    "tags": "techno, electronica, big beat, breakbeat, rave, dance, industrial, electro"
+   },
+   {
+    "artist": "Borgore",
+    "album": "Gorestep Vol.1.1",
+    "year": "2009",
+    "sim": 0.326,
+    "cover": "https://coverartarchive.org/release-group/8b2a2c58-46f6-4c53-86e9-0873d3cd35e5/front-250",
+    "tags": "dubstep, electronica"
+   }
+  ]
+ },
+ "graph": {
+  "available": true,
+  "query": "Playful, bouncy, happy drum and bass with chiptune and 8-bit video game synths, electro house and liquid funk influences, breakbeat energy, retro arcade melodies and a fun, colourful, nostalgic mood.",
+  "electronic_only": true,
+  "artists": [
+   {
+    "artist": "Sub Focus",
+    "score": 11.205,
+    "tags": "drum and bass, electro house, drum n bass, dubstep, breakbeat, drum  bass, drum 'n' bass, liquid funk"
+   },
+   {
+    "artist": "Chase & Status",
+    "score": 10.126,
+    "tags": "dubstep, drum and bass, drum n bass, liquid funk, drum 'n' bass, dance, electronica, breakbeat"
+   },
+   {
+    "artist": "Praga Khan",
+    "score": 10.114,
+    "tags": "rave music, house music, electronica, rave, dance, house, techno, belgian"
+   },
+   {
+    "artist": "Klute",
+    "score": 9.885,
+    "tags": "drum and bass, techno, early morning music, late night music, minimal, atmospheric, minimal techno, electronica"
+   },
+   {
+    "artist": "Boys Noize",
+    "score": 9.816,
+    "tags": "techno, electro house, electro, electronica, dance, house, party, minimal"
+   },
+   {
+    "artist": "The Bloody Beetroots",
+    "score": 9.809,
+    "tags": "new rave, electro house, techno, electro, dance, fidget house, electronica, italian"
+   },
+   {
+    "artist": "Bob Sinclar",
+    "score": 9.778,
+    "tags": "house, reggae, dance, club, french house, house music, french, party"
+   },
+   {
+    "artist": "DJ Yoda",
+    "score": 9.687,
+    "tags": "trip hop, hip hop music, turntablism, hip-hop, fun, electronica, weird, blue room"
+   }
+  ]
+ },
+ "source": "claude-sonnet-5-5 via the API, 06 Dec 10:21"
+}

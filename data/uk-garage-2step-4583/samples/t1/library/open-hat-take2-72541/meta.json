@@ -1,0 +1,16 @@
+{
+ "name": "open hat-take2-72541",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different open hi-hat one-shots played one at a time, each followed by a second of silence. Sound source: a short, airy open hat from a classic drum machine, with a gentle decay that gets choked by the next closed hat. Each is one short sizzle that fades. Production: In the style of Four Tet and Floating Points-style playful, rounded UK house and broken beat; Darkstar and Hyperdub-style wistful, glitchy 2-step. Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "1369649643",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "open hat",
+ "take": 2,
+ "seconds": 6.0,
+ "credits": 8,
+ "job": "09d8efb8e5d7273f5ed6ab433a8c3ce3085a923eb051a0db0ca52edfb63b2324"
+}

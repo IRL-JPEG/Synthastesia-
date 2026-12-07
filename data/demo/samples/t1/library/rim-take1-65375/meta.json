@@ -1,0 +1,16 @@
+{
+ "name": "rim-take1-65375",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different rimshot one-shots played one at a time, each followed by a second of silence. Sound source: a cross-stick on a jazz snare drum. Each is one dry click. Production: French touch: sampled from a late-1970s disco record, low-pass filtered, side-chain pumped, warm tape saturation, a little vinyl crackle. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "504055162",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "rim",
+ "take": 1,
+ "seconds": 4.3,
+ "credits": 8,
+ "job": "3a3eda00b47a8e24ce840c493266ec2d2d3a8d2af48c5c53c344245db56d1cab"
+}

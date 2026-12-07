@@ -1,0 +1,16 @@
+{
+ "name": "pad-take3-22786",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, a single pad note one-shot, played once and then silence. Sound source: a wide, slow, airy analog string-machine pad with a long attack and release, softly filtered, like a Juno-106 pad in a high-ceilinged hall. It is one held for two seconds note on the pitch F. Production: Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "3",
+ "seed": "3826354896",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "pad",
+ "take": 3,
+ "seconds": 4.9,
+ "credits": 8,
+ "job": "8cb3cd8d0ab33ce07124ca7d5b59a6c520ce2561cfd691620cf50541ea58a393"
+}

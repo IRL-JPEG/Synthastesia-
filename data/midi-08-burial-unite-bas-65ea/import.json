@@ -1,0 +1,27 @@
+{
+ "grid": "keep",
+ "grid_bpm": 120,
+ "offset_s": 1.3698,
+ "play_bpm": 120,
+ "start_bar": 75,
+ "bars": 8,
+ "tighten": false,
+ "roles": {
+  "t1": "bass",
+  "t2": "drums",
+  "t3": "lead",
+  "t4": "vocal"
+ },
+ "keep": [
+  "t1",
+  "t2",
+  "t3",
+  "t4"
+ ],
+ "names": {
+  "t1": "bass",
+  "t2": "drums",
+  "t3": "other",
+  "t4": "vocals"
+ }
+}

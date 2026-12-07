@@ -1,0 +1,6 @@
+# Core: import, rewrite, resample, slice, export. All have wheels for Python 3.10 to 3.14.
+requests
+numpy
+scipy
+soundfile
+pillow

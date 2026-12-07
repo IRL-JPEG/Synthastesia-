@@ -1,0 +1,16 @@
+{
+ "name": "open hat-take2-43239",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different open hi-hat one-shots played one at a time, each followed by a second of silence. Sound source: a disco open hi-hat sampled from vinyl. Each is one short sizzle that fades. Production: French touch: sampled from a late-1970s disco record, low-pass filtered, side-chain pumped, warm tape saturation, a little vinyl crackle. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "3932824624",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "open hat",
+ "take": 2,
+ "seconds": 5.2,
+ "credits": 8,
+ "job": "ff6824c95f98db218d36b0cb13edd9de336f5f4fad44da51928b47d9ce15856a"
+}

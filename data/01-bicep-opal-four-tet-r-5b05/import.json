@@ -1,0 +1,37 @@
+{
+ "grid": "retime",
+ "grid_bpm": 127.01,
+ "offset_s": 0.0886,
+ "play_bpm": 127.01,
+ "start_bar": 176,
+ "bars": 16,
+ "tighten": false,
+ "level": true,
+ "roles": {
+  "t1": "lead",
+  "t2": "lead",
+  "t3": "drums",
+  "t4": "pad",
+  "t5": "lead",
+  "t6": "bass",
+  "t7": "pluck"
+ },
+ "keep": [
+  "t1",
+  "t2",
+  "t3",
+  "t4",
+  "t5",
+  "t6",
+  "t7"
+ ],
+ "names": {
+  "t1": "trumpet",
+  "t2": "flutes",
+  "t3": "drums",
+  "t4": "synth pad",
+  "t5": "synth lead",
+  "t6": "electric bass",
+  "t7": "clean electric guitar"
+ }
+}

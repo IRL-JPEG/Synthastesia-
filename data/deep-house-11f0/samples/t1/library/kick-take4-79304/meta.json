@@ -1,0 +1,16 @@
+{
+ "name": "kick-take4-79304",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different kick drum one-shots played one at a time, each followed by a second of silence. Sound source: a soft, round 2-step garage kick with a short sine thump, sampled from a vintage drum machine and lightly saturated. Each is one low thump with a fast attack. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "3010824441",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "kick",
+ "take": 4,
+ "seconds": 5.7,
+ "credits": 8,
+ "job": "d1f07c1eb8fe6ddaac033b75f20587da9b2b3f3ad61b9cd408e96678df4adac9"
+}

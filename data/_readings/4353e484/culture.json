@@ -1,0 +1,189 @@
+{
+ "reading": {
+  "seen": "A chunky platform sneaker with colourful felt blob patches and pale blue laces floats mid-air in a white-tiled underground pedestrian tunnel with a blue stripe and fluorescent strip lights.",
+  "refs": [
+   "2010s UK post-dubstep and future garage, with the cold tiled-tunnel reverb of Night Bus and Tube culture",
+   "Darkstar and Hyperdub-style wistful, glitchy 2-step",
+   "Four Tet and Floating Points-style playful, rounded UK house and broken beat",
+   "Memphis Group and Y2K pastel-blob design, as a bright, toy-like electronic palette",
+   "Warp and IDM tactile micro-edits, with soft plastic and felt textures sampled and chopped",
+   "Early Ninja Tune downtempo breaks, as in Amon Tobin's Creatures"
+  ],
+  "evidence_used": "I leaned on Darkstar, Amon Tobin and Klute for the UK garage, glitch, IDM and drum and bass lineage and the cold transit-space atmosphere, and on Skepta's 2-step side in a minor way. I ignored Modestep, The Algorithm, Alex Clare and Fleur East, because their loud dubstep, rock and pop crossover does not match this clean, quiet, playful image.",
+  "sound_description": "Atmospheric, wistful UK garage and post-dubstep with glitchy IDM details, playful warm electronica, 2-step shuffle, soft synth pads, chopped vocals, late night and urban.",
+  "production": "Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.",
+  "roles": {
+   "kick": "a soft, round 2-step garage kick with a short sine thump, sampled from a vintage drum machine and lightly saturated",
+   "snare": "a tight, snappy garage snare with a short, bright plate reverb tail, layered with a soft, papery rimshot transient",
+   "clap": "a layered, slightly smeared clap with a dry body and a short, cold, tiled-room reverb, sitting off the grid",
+   "rim": "a small, dry wooden rimshot with a clicky transient, from a 90s drum machine",
+   "closed hat": "a crisp, thin, ticking hi-hat with a slight swing, from a sampled 909-style closed hat, high-passed",
+   "open hat": "a short, airy open hat from a classic drum machine, with a gentle decay that gets choked by the next closed hat",
+   "ride": "a soft, washy ride cymbal sampled from a jazz kit and lightly bitcrushed, used sparsely",
+   "crash": "a reversed, filtered soft crash with a long tunnel reverb tail, used as a transition",
+   "shaker": "a fast, soft, felt-like shaker with a swung 16th-note feel, close-miked and dry",
+   "perc": "a plasticky, hollow tuned percussion hit like a rubber-mallet marimba or a woodblock, with a short pitch drop, chopped and glitchy",
+   "sub": "a clean, warm sine sub bass with a slow glide and gentle low-end saturation, in the style of UK garage",
+   "bass": "a rounded, slightly wobbly mid-bass in the style of a Reese-lite, softly filtered, with fast 2-step-style note stabs",
+   "keys": "a mellow Rhodes-style electric piano with soft chorus and tape wobble, playing minor 9th chords in a small, dry room",
+   "pad": "a wide, cold, glassy analogue-style string pad with a slow filter sweep and a long tiled-hall reverb, as in post-dubstep",
+   "pluck": "a bright, rubbery, FM-style bell-like pluck, with a short, glitchy delay and a bitcrushed tail",
+   "lead": "a soft, slightly detuned square or saw lead synth in a vintage monosynth style, with portamento and gentle vibrato, melancholic and singing",
+   "vocal": "a pitched-up, formant-shifted, chopped female R&B vocal sample with breathy 'ooh' and 'ah' syllables, drenched in reverb",
+   "fx": "an underground train station ambience, with distant echoing footsteps, a train rumble and air-pressure whooshes, filtered and with long reverb"
+  },
+  "rewrite_brief": "Shift the rhythm toward a swung 2-step or broken-beat feel with syncopated, skipping kicks, ghost snares and sparse off-beat percussion, at a moderate tempo with plenty of space. Use minor 7th and 9th chords with soft, wistful voice-leading, keep the density low-to-medium with short, glitchy fills and chopped vocal or pluck motifs, and let the arrangement breathe with long pad swells and sudden drop-outs."
+ },
+ "covers": {
+  "available": true,
+  "covers_indexed": 322,
+  "baseline_sim": 0.131,
+  "neighbours": [
+   {
+    "artist": "Darkstar",
+    "album": "News From Nowhere",
+    "year": "2013",
+    "sim": 0.323,
+    "cover": "https://coverartarchive.org/release-group/a4297806-b906-4720-a231-db636a6f767f/front-250",
+    "tags": "electronic music, glitch, dubstep, uk garage, drum and bass"
+   },
+   {
+    "artist": "Klute",
+    "album": "Right Or Wrong",
+    "year": "1996",
+    "sim": 0.295,
+    "cover": "https://coverartarchive.org/release-group/2e142425-8a73-4b0c-913c-ba671033a3ef/front-250",
+    "tags": "drum and bass, techno, early morning music, late night music, minimal, atmospheric, minimal techno, electronica"
+   },
+   {
+    "artist": "Amon Tobin",
+    "album": "Creatures",
+    "year": "1996",
+    "sim": 0.28,
+    "cover": "https://coverartarchive.org/release-group/d8c1b86a-9f90-3965-9120-3f13b0cc43bb/front-250",
+    "tags": "trip hop, nu jazz, drum and bass, ninja tune, experimental, downtempo, electronica, idm"
+   },
+   {
+    "artist": "Draper",
+    "album": "Draper",
+    "year": "2012",
+    "sim": 0.279,
+    "cover": "https://coverartarchive.org/release-group/1a5a69e7-1339-4a5d-8b49-80f341b95168/front-250",
+    "tags": "electronic music, dubstep"
+   },
+   {
+    "artist": "Moderat",
+    "album": "Auf Kosten der Gesundheit",
+    "year": "2003",
+    "sim": 0.255,
+    "cover": "https://coverartarchive.org/release-group/f546675a-29c4-3308-8e4a-93bc544f33a0/front-250",
+    "tags": "techno, idm, minimal, electronica, dubstep, hypnotic, beautiful, electro"
+   },
+   {
+    "artist": "Modestep",
+    "album": "Evolution Theory",
+    "year": "2013",
+    "sim": 0.255,
+    "cover": "https://coverartarchive.org/release-group/7e02c366-6719-4af7-81a3-48936d90f527/front-250",
+    "tags": "dubstep, hard rock"
+   },
+   {
+    "artist": "Skepta",
+    "album": "Stupid EP",
+    "year": "2006",
+    "sim": 0.254,
+    "cover": "https://coverartarchive.org/release-group/f80eda64-787c-3adf-a34e-89078892346a/front-250",
+    "tags": "grime, hip hop music, uk garage, male vocalists, jam, hip-hop, great britain, dub step"
+   },
+   {
+    "artist": "Totally Enormous Extinct Dinosaurs",
+    "album": "Prehistory",
+    "year": "2011",
+    "sim": 0.238,
+    "cover": "https://coverartarchive.org/release-group/fe41e69a-f4a7-4a5d-ab35-c41a000b5c2d/front-250",
+    "tags": "uk garage, indie pop"
+   },
+   {
+    "artist": "Alex Clare",
+    "album": "Three Hearts",
+    "year": "2014",
+    "sim": 0.236,
+    "cover": "https://coverartarchive.org/release-group/0e57bcb4-f4ff-4fac-a610-ea14089c212b/front-250",
+    "tags": "dubstep, drum and bass, dance, house, club, party, electro, electronica"
+   },
+   {
+    "artist": "The Algorithm",
+    "album": "Trojans",
+    "year": "2012",
+    "sim": 0.234,
+    "cover": "https://coverartarchive.org/release-group/57968677-1bc2-4ca5-9efb-3ce9986e70a5/front-250",
+    "tags": "trance music, dubstep"
+   },
+   {
+    "artist": "Overseer",
+    "album": "Hit the Tarmac EP",
+    "year": "1997",
+    "sim": 0.233,
+    "cover": "https://coverartarchive.org/release-group/2db7ddbe-8db5-4fd6-a922-277e0e0c5204/front-250",
+    "tags": "big beat, electronica, breakbeat, techno, industrial, hip-hop, trip-hop, soundtrack"
+   },
+   {
+    "artist": "Fleur East",
+    "album": "Love, Sax and Flashbacks",
+    "year": "2015",
+    "sim": 0.225,
+    "cover": "https://coverartarchive.org/release-group/341e2022-902b-4774-820a-f1ee15b15be3/front-250",
+    "tags": "hip hop music, drum and bass"
+   }
+  ]
+ },
+ "graph": {
+  "available": true,
+  "query": "Atmospheric, wistful UK garage and post-dubstep with glitchy IDM details, playful warm electronica, 2-step shuffle, soft synth pads, chopped vocals, late night and urban.",
+  "electronic_only": true,
+  "artists": [
+   {
+    "artist": "James Blake",
+    "score": 10.378,
+    "tags": "experimental music, electronica, dubstep, experimental, vocal, garage, early morning music, chill"
+   },
+   {
+    "artist": "Klute",
+    "score": 10.252,
+    "tags": "drum and bass, techno, early morning music, late night music, minimal, atmospheric, minimal techno, electronica"
+   },
+   {
+    "artist": "Burial",
+    "score": 10.246,
+    "tags": "dubstep, uk garage, ambient, experimental, electronica, dub, atmospheric, idm"
+   },
+   {
+    "artist": "Squarepusher",
+    "score": 9.775,
+    "tags": "breakbeat, ambient music, idm, electronica, experimental, drum and bass, drum n bass, ambient"
+   },
+   {
+    "artist": "Faithless",
+    "score": 9.613,
+    "tags": "electronica, trip hop, dance, chillout, house, ambient, chill, downtempo"
+   },
+   {
+    "artist": "Sub Focus",
+    "score": 9.572,
+    "tags": "drum and bass, electro house, drum n bass, dubstep, breakbeat, drum  bass, drum 'n' bass, liquid funk"
+   },
+   {
+    "artist": "Skream",
+    "score": 9.456,
+    "tags": "dubstep, dub (music), grime, dub, electronica, electro, instrumental, bass"
+   },
+   {
+    "artist": "Rusko",
+    "score": 9.39,
+    "tags": "electronic music, dubstep, dub, grime, party, lounge, house, techno"
+   }
+  ]
+ },
+ "method": "genre",
+ "source": "claude-sonnet-5-5 via the API, 06 Dec 14:20"
+}

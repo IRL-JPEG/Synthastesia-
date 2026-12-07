@@ -1,0 +1,188 @@
+{
+ "reading": {
+  "seen": "A flat, minimal composition of loose abstract shapes on an off-white ground: a yellow circle, two dark green dots, a pale green and red diagonal line, a pink rounded rectangle, a teal blob and a dark green zigzag leaf form, in a cut-paper, Matisse-like style.",
+  "refs": [
+   "Matisse paper cut-out aesthetic translated into playful, spacious UK bass music",
+   "Ninja Tune / Amon Tobin 90s nu-jazz and trip-hop sampling collage",
+   "Darkstar 'News From Nowhere' era: melancholy, warm, glitchy post-dubstep and UK garage",
+   "Early 2010s Brainfeeder / Warp-style bright, bubbly beat music with colourful synths",
+   "Two-step UK garage swing with skippy shuffled hats and chopped vocal bits",
+   "Intelligent drum and bass, Klute and early Metalheadz-era atmospheric minimal rollers"
+  ],
+  "evidence_used": "I leaned on Darkstar, Amon Tobin, Klute and Totally Enormous Extinct Dinosaurs for the warm, playful UK garage, post-dubstep and nu-jazz drum and bass thread; I ignored Kill The Noise, Alex Clare and Wolfgun because their aggressive EDM and dubstep tags clash with the soft, airy flat-colour look, and I treated Skepta lightly (only the garage swing, not the grime).",
+  "sound_description": "Playful, warm, melancholic and beautiful uk garage, post-dubstep, idm and nu jazz drum and bass with glitchy percussion, soft synths, chopped vocals and downtempo electronica atmosphere, late 90s to early 2010s.",
+  "production": "Warm, slightly lo-fi 1990s-2010s sampler and hardware-synth production (Akai S3000 and Roland JV/Juno), light tape saturation, short airy plate reverb with lots of dry space, soft transients, crisp but not harsh top end, subtle bit-crushed glitch edits.",
+  "roles": {
+   "kick": "a soft, round two-step garage kick sampled from a vinyl break, short tail, with a gentle low thump",
+   "snare": "a tight, dry jazz-break snare sampled from an old record, with light room ambience and slight crackle",
+   "clap": "a layered, airy finger-snap and clap with short plate reverb, UK garage style",
+   "rim": "a woody rimshot click, dry and short, like a sampled side-stick from a Ninja Tune break",
+   "closed hat": "a crisp, shuffled closed hi-hat from a 90s drum machine, slightly swung and light",
+   "open hat": "a short, airy open hi-hat with a quick decay, sampled from a vintage drum machine",
+   "ride": "a soft jazz ride cymbal played with a wooden stick in a small room, with gentle ping and wash",
+   "crash": "a thin, reversed-tail crash cymbal with soft attack and washed-out plate reverb",
+   "shaker": "a fast, light maracas-style shaker with a swung 16th feel, dry and bright but not harsh",
+   "perc": "a marimba-like wooden mallet tap and a small bongo hit, dry and playful, pitched high",
+   "sub": "a clean, pure sine sub-bass with slow-moving glide, round and deep, UK garage style",
+   "bass": "a warm, rubbery Reese-lite analog mono bass with a mild low-pass filter, bouncy two-step pattern",
+   "keys": "a mellow Rhodes electric piano with soft chorus and light tape wobble, jazzy 7th chords",
+   "pad": "a warm, hazy analog string-and-choir pad with slow filter movement, wide and soft, 90s trip-hop mood",
+   "pluck": "a bright, bubbly marimba-meets-FM pluck with a short decay, like an early 2010s post-dubstep synth",
+   "lead": "a soft, slightly detuned analog mono synth lead with gentle portamento and a rounded, singing tone",
+   "vocal": "chopped, pitched-up R&B vocal snippets, breathy and airy, with formant shift and short reverb, UK garage style",
+   "fx": "glitchy tape-stop swoops, vinyl crackle and soft filtered noise risers, with delicate bit-crushed blips"
+  },
+  "rewrite_brief": "Move to a swung, skippy two-step or broken-beat feel with syncopated, off-grid kicks, ghosted snares and light hat shuffles, leaving plenty of space and dropping the dense four-on-the-floor drive. Use warm, jazzy minor-7th and 9th voicings with short, playful melodic fragments and call-and-response, keep the arrangement airy and sparse with small glitch edits and fills, and let sections change through subtraction rather than build-and-drop."
+ },
+ "covers": {
+  "available": true,
+  "covers_indexed": 322,
+  "baseline_sim": 0.154,
+  "neighbours": [
+   {
+    "artist": "Darkstar",
+    "album": "News From Nowhere",
+    "year": "2013",
+    "sim": 0.437,
+    "cover": "https://coverartarchive.org/release-group/a4297806-b906-4720-a231-db636a6f767f/front-250",
+    "tags": "electronic music, glitch, dubstep, uk garage, drum and bass"
+   },
+   {
+    "artist": "Moderat",
+    "album": "Auf Kosten der Gesundheit",
+    "year": "2003",
+    "sim": 0.413,
+    "cover": "https://coverartarchive.org/release-group/f546675a-29c4-3308-8e4a-93bc544f33a0/front-250",
+    "tags": "techno, idm, minimal, electronica, dubstep, hypnotic, beautiful, electro"
+   },
+   {
+    "artist": "Skepta",
+    "album": "Stupid EP",
+    "year": "2006",
+    "sim": 0.389,
+    "cover": "https://coverartarchive.org/release-group/f80eda64-787c-3adf-a34e-89078892346a/front-250",
+    "tags": "grime, hip hop music, uk garage, male vocalists, jam, hip-hop, great britain, dub step"
+   },
+   {
+    "artist": "Wolfgun",
+    "album": "Physics",
+    "year": "2011",
+    "sim": 0.387,
+    "cover": "https://coverartarchive.org/release-group/cd35fb79-c856-495a-9f88-63f3a987cd81/front-250",
+    "tags": "edm, drum and bass"
+   },
+   {
+    "artist": "Lionrock",
+    "album": "City Delirious",
+    "year": "1997",
+    "sim": 0.385,
+    "cover": "https://coverartarchive.org/release-group/3d6b43ae-a174-3b57-a13a-96a62d26b325/front-250",
+    "tags": "trip-hop, techno, big beat, electronica, house, heavy beat rock, dance, club"
+   },
+   {
+    "artist": "Amon Tobin",
+    "album": "Creatures",
+    "year": "1996",
+    "sim": 0.383,
+    "cover": "https://coverartarchive.org/release-group/d8c1b86a-9f90-3965-9120-3f13b0cc43bb/front-250",
+    "tags": "trip hop, nu jazz, drum and bass, ninja tune, experimental, downtempo, electronica, idm"
+   },
+   {
+    "artist": "Klute",
+    "album": "Right Or Wrong",
+    "year": "1996",
+    "sim": 0.383,
+    "cover": "https://coverartarchive.org/release-group/2e142425-8a73-4b0c-913c-ba671033a3ef/front-250",
+    "tags": "drum and bass, techno, early morning music, late night music, minimal, atmospheric, minimal techno, electronica"
+   },
+   {
+    "artist": "Totally Enormous Extinct Dinosaurs",
+    "album": "Prehistory II",
+    "year": "2011",
+    "sim": 0.381,
+    "cover": "https://coverartarchive.org/release-group/25e0062f-d6c0-41df-bfab-15a2274c5f2d/front-250",
+    "tags": "uk garage, indie pop"
+   },
+   {
+    "artist": "Kill The Noise",
+    "album": "Roots",
+    "year": "2010",
+    "sim": 0.351,
+    "cover": "https://coverartarchive.org/release-group/710a0198-aefb-4b1c-b798-2314d31d6264/front-250",
+    "tags": "electro house, dubstep"
+   },
+   {
+    "artist": "Drumattic Twins",
+    "album": "Hammer & Tongs",
+    "year": "2009",
+    "sim": 0.345,
+    "cover": "https://coverartarchive.org/release-group/77c667ae-6c94-43b2-b37d-25dfad57d199/front-250",
+    "tags": "dance, breakbeat"
+   },
+   {
+    "artist": "Draper",
+    "album": "Draper",
+    "year": "2012",
+    "sim": 0.345,
+    "cover": "https://coverartarchive.org/release-group/1a5a69e7-1339-4a5d-8b49-80f341b95168/front-250",
+    "tags": "electronic music, dubstep"
+   },
+   {
+    "artist": "Alex Clare",
+    "album": "Three Hearts",
+    "year": "2014",
+    "sim": 0.34,
+    "cover": "https://coverartarchive.org/release-group/0e57bcb4-f4ff-4fac-a610-ea14089c212b/front-250",
+    "tags": "dubstep, drum and bass, dance, house, club, party, electro, electronica"
+   }
+  ]
+ },
+ "graph": {
+  "available": true,
+  "query": "Playful, warm, melancholic and beautiful uk garage, post-dubstep, idm and nu jazz drum and bass with glitchy percussion, soft synths, chopped vocals and downtempo electronica atmosphere, late 90s to early 2010s.",
+  "electronic_only": true,
+  "artists": [
+   {
+    "artist": "Thievery Corporation",
+    "score": 10.012,
+    "tags": "electronica, trip hop, chillout, downtempo, lounge, chill, ambient, dub"
+   },
+   {
+    "artist": "Blue States",
+    "score": 9.868,
+    "tags": "trip hop, experimental music, chillout, downtempo, lounge, electronica, chill, ambient"
+   },
+   {
+    "artist": "DJ Krush",
+    "score": 9.523,
+    "tags": "turntablism, trip hop, downtempo, chillout, hip-hop, electronica, japanese, electro"
+   },
+   {
+    "artist": "Matthew Dear",
+    "score": 9.401,
+    "tags": "electropop, tech house, minimal, electronica, techno, minimal techno, pop, minimal house"
+   },
+   {
+    "artist": "Zero 7",
+    "score": 9.334,
+    "tags": "downtempo, electronica, chillout, trip-hop, alternative, ambient, chill, 00s"
+   },
+   {
+    "artist": "Faithless",
+    "score": 9.324,
+    "tags": "electronica, trip hop, dance, chillout, house, ambient, chill, downtempo"
+   },
+   {
+    "artist": "Burial",
+    "score": 9.297,
+    "tags": "dubstep, uk garage, ambient, experimental, electronica, dub, atmospheric, idm"
+   },
+   {
+    "artist": "R\u00f6yksopp",
+    "score": 9.234,
+    "tags": "downtempo, chillout, electronica, ambient, norwegian, dance, trip-hop, electro"
+   }
+  ]
+ },
+ "source": "claude-sonnet-5-5 via the API, 06 Dec 12:14"
+}

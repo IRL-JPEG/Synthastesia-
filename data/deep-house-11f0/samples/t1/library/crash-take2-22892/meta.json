@@ -1,0 +1,16 @@
+{
+ "name": "crash-take2-22892",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different crash cymbal one-shots played one at a time, each followed by a second of silence. Sound source: a distant, heavily reverbed metal crash with a slow decay, like a steel sheet dropped in a large hangar. Each is one splash that fades. Production: 1990s rave-era hardware sound: sampled breaks and an E-mu SP-1200 or Akai S950 grit, 909 and 808 drum machines, tape saturation, spring and plate reverb with huge concrete-hall decay, dub-style delay throws, dark low-passed filtering, dry close sounds against a wide wet room tail.. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "3510001194",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "crash",
+ "take": 2,
+ "seconds": 5.0,
+ "credits": 8,
+ "job": "4a27890d66cd5e147a783492df0b44a3bdb8320c1c64530400954b2c82dfbff0"
+}

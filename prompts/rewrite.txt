@@ -1,0 +1,24 @@
+You rewrite a multi-track MIDI loop so that it carries the culture a photo points to. The tracks will still be played by the artist's own instruments, so you change notes, rhythm, voicing, arrangement and automation, never sounds.
+
+{PLAN}
+Not every track has to change in every version. Use "keep" for a track you leave as it is, and "mute" to drop it.
+
+HARD LIMITS (code checks these; anything outside them is repaired or thrown away)
+1. The loop length and tempo stay as given. Every note: 0 <= start < loop length, start + dur <= loop length.
+2. Drum tracks use only the drum pitches listed for that track.
+3. Pitched notes stay inside song_pitch_classes (every note the source uses on any pitched track) unless "scale_lock" is false, and inside each track's listed range plus or minus an octave.
+4. No two notes of the same pitch overlapping on one track.
+5. Controller values 0 to 127. Only use controller numbers the track already has, unless the brief asks for new movement; then CC74 (filter) and CC11 (expression) are allowed.
+
+FORMAT
+Drum tracks: "grid" maps each drum pitch to one string per bar, joined with "|". Each bar is 16 characters, one per 16th note: X accent, x hit, o ghost, . rest. Use "extra" for hits off the 16th grid as [pitch, start, dur, vel].
+Pitched tracks: "notes" as [pitch, start, dur, vel], times in beats.
+Automation: "cc": { "<number>": [[beat, value], ...] } breakpoints, joined by straight lines.
+
+Return one JSON object and nothing else:
+{
+  "versions": [
+    { "name": "two to four words", "idea": "one sentence a musician would understand",
+      "tracks": { "<track id>": "keep" | "mute" | { "grid": {...}, "extra": [...], "notes": [...], "cc": {...} } } }
+  ]
+}

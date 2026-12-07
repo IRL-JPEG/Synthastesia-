@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Imago</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f6f2;--ink:#17231b;--soft:#6d7a70;--sun:#fcc80e;--leaf:#0a6b2e;--sea:#0c8296;--coral:#d9431c;--blush:#f4b9b0;--mint:#8fd0ac;color-scheme:light}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.45 "Lato","Helvetica Neue",Arial,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;
+  padding:max(28px,env(safe-area-inset-top)) 26px max(28px,env(safe-area-inset-bottom));min-height:100dvh;overflow:hidden;position:relative}
+h1{font:900 33px/1.08 "Lato","Helvetica Neue",Arial,sans-serif;margin:0;text-align:center;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0;text-align:center;color:var(--soft);text-wrap:balance}
+.sh{position:absolute;z-index:-1}
+.sun{width:120px;height:120px;border-radius:50%;background:var(--sun);right:-30px;top:8%}
+.sea{width:190px;height:170px;border-radius:58% 42% 37% 63%/45% 38% 62% 55%;background:var(--sea);left:-110px;bottom:-80px;transform:rotate(18deg)}
+.leaf{width:26px;height:170px;border-radius:50%;background:var(--leaf);right:34px;bottom:5%;transform:rotate(28deg)}
+.blush{width:110px;height:50px;border-radius:18px;background:var(--blush);left:-34px;top:5%;transform:rotate(-24deg)}
+.shot{width:min(74vw,300px);aspect-ratio:1;border-radius:50%;border:0;background:var(--ink);color:var(--bg);font:600 20px "Lato",sans-serif;display:grid;place-items:center;
+  box-shadow:0 18px 40px rgba(23,35,27,.22);overflow:hidden;position:relative;cursor:pointer;transition:transform .5s cubic-bezier(.2,.8,.2,1),border-radius .6s}
+.shot:active{transform:scale(.97)}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shot.has{border-radius:34px}
+.shot span{position:relative}
+input[type=text]{width:min(74vw,300px);border:0;border-radius:999px;padding:14px 20px;font:inherit;background:rgba(255,255,255,.8);box-shadow:inset 0 0 0 1px rgba(23,35,27,.1);text-align:center}
+input[type=text]::placeholder{color:#9aa49c}
+.go{border:0;border-radius:999px;padding:16px 38px;font:600 18px "Lato",sans-serif;background:var(--coral);color:#fff;box-shadow:0 10px 24px rgba(217,67,28,.3)}
+.go:disabled{opacity:.5}
+.again{border:0;background:none;color:var(--soft);font:inherit;text-decoration:underline;padding:8px}
+[hidden]{display:none!important}
+.fine{font-size:13px;max-width:30ch}
+#done h1{font-size:40px}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+body>*:not(.sh),#ask>*,#done>*{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="sh sun"></div><div class="sh sea"></div><div class="sh leaf"></div><div class="sh blush"></div>
+
+<div id="ask" style="display:contents">
+  <h1>Photograph something you find beautiful.</h1>
+  <button class="shot" id="shot" aria-label="Take a photo"><span id="shotlabel">Take a photo</span><img id="prev" alt="" hidden></button>
+  <input id="file" type="file" accept="image/*" capture="environment" hidden>
+  <input id="who" type="text" placeholder="Your first name (optional)" maxlength="20" autocomplete="given-name" hidden>
+  <button class="go" id="go" hidden>Send it to the screen</button>
+  <button class="again" id="again" hidden>Take another</button>
+  <p class="fine" id="fine">It goes up on the big screen and is read by an AI model to choose the music.</p>
+  <p id="err" style="color:var(--coral)" role="alert"></p>
+</div>
+<div id="done" hidden style="display:contents">
+  <h1>Thank you.<br>Watch the screen.</h1>
+  <p>Your photo is about to change the music.</p>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);let blob=null;
+$("#shot").addEventListener("click",()=>$("#file").click());
+$("#again").addEventListener("click",()=>$("#file").click());
+$("#file").addEventListener("change",async e=>{
+  const f=e.target.files[0];if(!f)return;$("#err").textContent="";
+  try{blob=await shrink(f)}catch(x){blob=f}           // if the phone cannot draw it, send the file as it is: the server tidies it
+  $("#prev").src=URL.createObjectURL(blob);$("#prev").hidden=false;$("#shotlabel").hidden=true;$("#shot").classList.add("has");
+  $("#who").hidden=false;$("#go").hidden=false;$("#again").hidden=false;e.target.value="";
+});
+function shrink(file){return new Promise((ok,no)=>{
+  const im=new Image();im.onload=()=>{const k=Math.min(1,1600/Math.max(im.naturalWidth,im.naturalHeight)),c=document.createElement("canvas");
+    c.width=Math.round(im.naturalWidth*k);c.height=Math.round(im.naturalHeight*k);c.getContext("2d").drawImage(im,0,0,c.width,c.height);
+    c.toBlob(b=>b?ok(b):no(new Error("no blob")),"image/jpeg",.88)};
+  im.onerror=()=>no(new Error("unreadable"));im.src=URL.createObjectURL(file)})}
+$("#go").addEventListener("click",async()=>{
+  if(!blob)return;$("#go").disabled=true;$("#go").textContent="Sending…";$("#err").textContent="";
+  try{
+    const r=await fetch("/api/snap",{method:"POST",headers:{"content-type":"image/jpeg","x-name":encodeURIComponent($("#who").value.trim())},body:blob});
+    if(!r.ok)throw new Error((await r.json()).error||"It did not send.");
+    $("#ask").hidden=true;$("#done").hidden=false;
+  }catch(x){$("#err").textContent=x.message+" Try again.";$("#go").disabled=false;$("#go").textContent="Send it to the screen"}
+});
+</script>
+</body>
+</html>

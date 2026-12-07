@@ -1,0 +1,19 @@
+{
+ "grid": "keep",
+ "grid_bpm": 120,
+ "offset_s": 1.375,
+ "play_bpm": 120,
+ "start_bar": 7,
+ "bars": 32,
+ "tighten": false,
+ "level": true,
+ "roles": {
+  "t1": "drums"
+ },
+ "keep": [
+  "t1"
+ ],
+ "names": {
+  "t1": "MIDI 08 - Burial - Unite drums"
+ }
+}

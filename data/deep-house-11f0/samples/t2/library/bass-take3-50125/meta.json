@@ -1,0 +1,16 @@
+{
+ "name": "bass-take3-50125",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, a single bass note one-shot, played once and then silence. Sound source: a warm, rounded, analog mono synth bass, like a Moog or a Juno bass, with a low-pass filter envelope and slight saturation, playing short syncopated notes. It is one held for two seconds note on the pitch D. Production: Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "3",
+ "seed": "2917902181",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "bass",
+ "take": 3,
+ "seconds": 5.1,
+ "credits": 8,
+ "job": "24da70bab13814ade060e7e86be2cf91d96e0f51f1318ee109f29cbb67e1410f"
+}

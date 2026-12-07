@@ -1,0 +1,28 @@
+{
+ "picks": {
+  "t1": {
+   "clap": "clap/1/1",
+   "crash": "crash/1/1",
+   "kick": "kick/1/1",
+   "open hat": "open hat/1/1",
+   "perc": "perc/1/1",
+   "rim": "rim/1/1",
+   "shaker": "shaker/1/1"
+  },
+  "t2": {
+   "bass": "bass/1/1"
+  },
+  "t3": {
+   "keys": "keys/1/1"
+  },
+  "t4": {
+   "pad": "pad/1/1"
+  },
+  "t5": {
+   "lead": "lead/1/1"
+  }
+ },
+ "deck": [
+  "6901c337"
+ ]
+}

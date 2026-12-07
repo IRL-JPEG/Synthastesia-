@@ -1,0 +1,16 @@
+{
+ "name": "clap-take4-15650",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different hand clap one-shots played one at a time, each followed by a second of silence. Sound source: a layered, slightly smeared clap with a dry body and a short, cold, tiled-room reverb, sitting off the grid. Each is one tight clap. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "4161195080",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "clap",
+ "take": 4,
+ "seconds": 5.4,
+ "credits": 8,
+ "job": "79cb0f5833a0be05b9d3c395c2aa5dd75d4f03ff07ce46bed85ba4f781d3063b"
+}

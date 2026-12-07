@@ -1,0 +1,72 @@
+{
+ "keys": [
+  {
+   "id": "keys/1/1",
+   "voice": "keys",
+   "take": 1,
+   "n": 1,
+   "url": "hits/keys/take1-1.wav",
+   "root": 64.1,
+   "seconds": 2.6,
+   "centroid_hz": 342,
+   "sounds_like": "tonal",
+   "src": "library/keys-take1-57976/output.wav",
+   "start": 0.025,
+   "end": 2.625,
+   "tonal": true,
+   "prompt": "TrackType: SFX, a single keyboard note one-shot, played once and then silence. Sound source: a Fender Rhodes electric piano through a phaser, French touch. It is one short note on the pitch E. Production: French touch: sampled from a late-1970s disco record, low-pass filtered, side-chain pumped, warm tape saturation, a little vinyl crackle. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+   "rid": "9e65f28f"
+  },
+  {
+   "id": "keys/2/1",
+   "voice": "keys",
+   "take": 2,
+   "n": 1,
+   "url": "hits/keys/take2-1.wav",
+   "root": 64.0,
+   "seconds": 1.664,
+   "centroid_hz": 1307,
+   "sounds_like": "snare, clap or rim",
+   "src": "library/keys-take2-79449/output.wav",
+   "start": 0.0,
+   "end": 1.664,
+   "tonal": true,
+   "prompt": "TrackType: SFX, a single keyboard note one-shot, played once and then silence. Sound source: a dub techno chord stab from a Roland Juno-106 or an electric piano, with tape delay and spring reverb, minor 7th voicing, dull and muted. It is one short note on the pitch E. Production: 1990s rave-era hardware sound: sampled breaks and an E-mu SP-1200 or Akai S950 grit, 909 and 808 drum machines, tape saturation, spring and plate reverb with huge concrete-hall decay, dub-style delay throws, dark low-passed filtering, dry close sounds against a wide wet room tail.. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+   "rid": "81db72da"
+  },
+  {
+   "id": "keys/3/1",
+   "voice": "keys",
+   "take": 3,
+   "n": 1,
+   "url": "hits/keys/take3-1.wav",
+   "root": 63.59,
+   "seconds": 2.6,
+   "centroid_hz": 328,
+   "sounds_like": "tonal",
+   "src": "library/keys-take3-54542/output.wav",
+   "start": 0.0,
+   "end": 2.6,
+   "tonal": true,
+   "prompt": "TrackType: SFX, a single keyboard note one-shot, played once and then silence. Sound source: a warm Rhodes electric piano with soft tremolo and jazzy minor-ninth chords, recorded through a tape-saturated chorus, intimate. It is one short note on the pitch E. Production: Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+   "rid": "e14658b4"
+  },
+  {
+   "id": "keys/4/1",
+   "voice": "keys",
+   "take": 4,
+   "n": 1,
+   "url": "hits/keys/take4-1.wav",
+   "root": 68.97,
+   "seconds": 2.6,
+   "centroid_hz": 245,
+   "sounds_like": "kick",
+   "src": "library/keys-take4-85013/output.wav",
+   "start": 0.0374,
+   "end": 2.6374,
+   "tonal": true,
+   "prompt": "TrackType: SFX, a single keyboard note one-shot, played once and then silence. Sound source: a mellow Rhodes-style electric piano with soft chorus and tape wobble, playing minor 9th chords in a small, dry room. It is one short note on the pitch E. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+   "rid": "4353e484"
+  }
+ ]
+}

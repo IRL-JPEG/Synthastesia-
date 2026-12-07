@@ -1,0 +1,16 @@
+{
+ "name": "vocal-take1-32196",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, a single sung vocal note one-shot, played once and then silence. Sound source: a breathy wordless vocal. It is one held for two seconds note on the pitch E. Production: French touch: sampled from a late-1970s disco record, low-pass filtered, side-chain pumped, warm tape saturation, a little vinyl crackle. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "3",
+ "seed": "913553507",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "vocal",
+ "take": 1,
+ "seconds": 5.5,
+ "credits": 8,
+ "job": "0990d46c2723ad00d8e1e08b1e9fe92fc132ef2be1f4089a9f10701d4965d1d8"
+}

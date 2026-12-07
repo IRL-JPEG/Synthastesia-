@@ -1,0 +1,19 @@
+{
+ "grid": "keep",
+ "grid_bpm": 175,
+ "offset_s": 0,
+ "play_bpm": 175,
+ "start_bar": 0,
+ "bars": 4,
+ "tighten": false,
+ "level": true,
+ "roles": {
+  "t1": "drums"
+ },
+ "keep": [
+  "t1"
+ ],
+ "names": {
+  "t1": "Aluminium Teeth drum edits 4 (175)"
+ }
+}

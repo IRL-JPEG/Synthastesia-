@@ -1,0 +1,16 @@
+{
+ "name": "shaker-take2-47713",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different shaker one-shots played one at a time, each followed by a second of silence. Sound source: a shaker. Each is one short shake. Production: French touch: sampled from a late-1970s disco record, low-pass filtered, side-chain pumped, warm tape saturation, a little vinyl crackle. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "1567786373",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "shaker",
+ "take": 2,
+ "seconds": 5.5,
+ "credits": 8,
+ "job": "2ef02a5222098bf585b1ad312290d86f948f26ec07be5a170683a4a563c43888"
+}

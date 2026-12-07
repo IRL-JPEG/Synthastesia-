@@ -1,0 +1,26 @@
+{
+ "keys": [
+  {
+   "id": "keys/1/1",
+   "voice": "keys",
+   "take": 1,
+   "n": 1,
+   "url": "hits/keys/take1-1.wav",
+   "root": 58.02,
+   "seconds": 2.568,
+   "centroid_hz": 215,
+   "sounds_like": "tom or bass"
+  },
+  {
+   "id": "keys/2/1",
+   "voice": "keys",
+   "take": 2,
+   "n": 1,
+   "url": "hits/keys/take2-1.wav",
+   "root": 58.06,
+   "seconds": 2.44,
+   "centroid_hz": 133,
+   "sounds_like": "kick"
+  }
+ ]
+}

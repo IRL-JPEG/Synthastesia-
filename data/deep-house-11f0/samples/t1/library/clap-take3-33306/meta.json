@@ -1,0 +1,16 @@
+{
+ "name": "clap-take3-33306",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different hand clap one-shots played one at a time, each followed by a second of silence. Sound source: a layered, soft 909-style clap with a short plate reverb, understated. Each is one tight clap. Production: Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "4040519151",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "clap",
+ "take": 3,
+ "seconds": 6.5,
+ "credits": 8,
+ "job": "98fefc6b3b40b4137245f4036d2d14b2657d3e3ec3b4ab4a42f14cfc6e999138"
+}

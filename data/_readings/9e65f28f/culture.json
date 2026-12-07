@@ -1,0 +1,181 @@
+{
+ "reading": {
+  "seen": "A single golden croissant on a white background, laminated layers curling around a diagonal spine, with hand-drawn black lines crossing it.",
+  "refs": [
+   "Paris at dawn: the boulangerie before the cafes open",
+   "French touch, 1996 to 2000: filtered disco loops from the Roule and Crydamoure labels",
+   "late-1970s Paris disco records as sample sources",
+   "jazz manouche and the cafe trio: brushes, upright bass, swing guitar",
+   "liquid drum and bass's early-morning side: rolling, warm, jazzy"
+  ],
+  "evidence_used": "Klute (tagged drum and bass, early morning music) and Darkstar (uk garage, drum and bass) fit the morning, liquid side and I used them; Cashmere Cat, AlunaGeorge and Overseer look similar only because their covers are minimal images on white, so I ignored them.",
+  "sound_description": "french house, filter house, disco, jazzy, warm, funky, groovy, sampled, liquid drum and bass, early morning music",
+  "production": "French touch: sampled from a late-1970s disco record, low-pass filtered, side-chain pumped, warm tape saturation, a little vinyl crackle",
+  "roles": {
+   "kick": "a filtered disco kick drum sampled from a 1978 Paris disco record",
+   "snare": "a jazz snare drum played with wire brushes in a small Paris cafe",
+   "closed hat": "a brushed hi-hat from a jazz trio, played very close",
+   "open hat": "a disco open hi-hat sampled from vinyl",
+   "ride": "a dark jazz ride cymbal played with a soft stick",
+   "rim": "a cross-stick on a jazz snare drum",
+   "sub": "the lowest note of an upright double bass, deep and round",
+   "bass": "a filtered disco bass guitar played with a pick",
+   "keys": "a Fender Rhodes electric piano through a phaser, French touch",
+   "pad": "a filtered disco string section sampled from vinyl",
+   "pluck": "a gypsy jazz guitar, a single plucked note in manouche style",
+   "lead": "a French musette accordion"
+  },
+  "rewrite_brief": "Bring disco into the roller: off-beat open hats, octave-jumping bass and slow filter sweeps that open over several bars. For the softer versions borrow the cafe trio: swung ride, walking lines, keys comping in two."
+ },
+ "covers": {
+  "available": true,
+  "covers_indexed": 229,
+  "baseline_sim": 0.112,
+  "neighbours": [
+   {
+    "artist": "Darkstar",
+    "album": "News From Nowhere",
+    "year": "2013",
+    "sim": 0.342,
+    "cover": "https://coverartarchive.org/release-group/a4297806-b906-4720-a231-db636a6f767f/front-250",
+    "tags": "electronic music, glitch, dubstep, uk garage, drum and bass"
+   },
+   {
+    "artist": "Cashmere Cat",
+    "album": "Mirror Maru",
+    "year": "2012",
+    "sim": 0.328,
+    "cover": "https://coverartarchive.org/release-group/260fffbb-67af-4eaf-8d4f-d36adfaad8a3/front-250",
+    "tags": "electronic music, breakbeat"
+   },
+   {
+    "artist": "Moderat",
+    "album": "Auf Kosten der Gesundheit",
+    "year": "2003",
+    "sim": 0.302,
+    "cover": "https://coverartarchive.org/release-group/f546675a-29c4-3308-8e4a-93bc544f33a0/front-250",
+    "tags": "techno, idm, minimal, electronica, dubstep, hypnotic, beautiful, electro"
+   },
+   {
+    "artist": "Klute",
+    "album": "Right Or Wrong",
+    "year": "1996",
+    "sim": 0.281,
+    "cover": "https://coverartarchive.org/release-group/2e142425-8a73-4b0c-913c-ba671033a3ef/front-250",
+    "tags": "drum and bass, techno, early morning music, late night music, minimal, atmospheric, minimal techno, electronica"
+   },
+   {
+    "artist": "AlunaGeorge",
+    "album": "You Know You Like It",
+    "year": "2011",
+    "sim": 0.28,
+    "cover": "https://coverartarchive.org/release-group/c0967ca9-bda2-4969-80e3-c89cc7b4f983/front-250",
+    "tags": "uk garage, trip hop"
+   },
+   {
+    "artist": "Overseer",
+    "album": "Hit the Tarmac EP",
+    "year": "1997",
+    "sim": 0.278,
+    "cover": "https://coverartarchive.org/release-group/2db7ddbe-8db5-4fd6-a922-277e0e0c5204/front-250",
+    "tags": "big beat, electronica, breakbeat, techno, industrial, hip-hop, trip-hop, soundtrack"
+   },
+   {
+    "artist": "Flux Pavilion",
+    "album": "Nuke 'Em EP",
+    "year": "2009",
+    "sim": 0.277,
+    "cover": "https://coverartarchive.org/release-group/e1540820-1cb1-47a3-b2e6-4c4c185897d7/front-250",
+    "tags": "dubstep, miami bass"
+   },
+   {
+    "artist": "Drumattic Twins",
+    "album": "Hammer & Tongs",
+    "year": "2009",
+    "sim": 0.269,
+    "cover": "https://coverartarchive.org/release-group/77c667ae-6c94-43b2-b37d-25dfad57d199/front-250",
+    "tags": "dance, breakbeat"
+   },
+   {
+    "artist": "Amon Tobin",
+    "album": "Creatures",
+    "year": "1996",
+    "sim": 0.258,
+    "cover": "https://coverartarchive.org/release-group/d8c1b86a-9f90-3965-9120-3f13b0cc43bb/front-250",
+    "tags": "trip hop, nu jazz, drum and bass, ninja tune, experimental, downtempo, electronica, idm"
+   },
+   {
+    "artist": "Lionrock",
+    "album": "City Delirious",
+    "year": "1997",
+    "sim": 0.249,
+    "cover": "https://coverartarchive.org/release-group/3d6b43ae-a174-3b57-a13a-96a62d26b325/front-250",
+    "tags": "trip-hop, techno, big beat, electronica, house, heavy beat rock, dance, club"
+   },
+   {
+    "artist": "Minuit",
+    "album": "Luck",
+    "year": "2000",
+    "sim": 0.246,
+    "cover": "https://coverartarchive.org/release-group/cd2bed1e-5a81-4c25-b794-d3335b618a52/front-250",
+    "tags": "electronic music, breakbeat"
+   },
+   {
+    "artist": "Modestep",
+    "album": "Evolution Theory",
+    "year": "2013",
+    "sim": 0.242,
+    "cover": "https://coverartarchive.org/release-group/7e02c366-6719-4af7-81a3-48936d90f527/front-250",
+    "tags": "dubstep, hard rock"
+   }
+  ]
+ },
+ "graph": {
+  "available": true,
+  "query": "french house, filter house, disco, jazzy, warm, funky, groovy, sampled, liquid drum and bass, early morning music",
+  "electronic_only": true,
+  "artists": [
+   {
+    "artist": "Bob Sinclar",
+    "score": 9.968,
+    "tags": "house, reggae, dance, club, french house, house music, french, party"
+   },
+   {
+    "artist": "Kraak & Smaak",
+    "score": 9.539,
+    "tags": "house, funk, dance, nu jazz, chillout, lounge, chill, evening music"
+   },
+   {
+    "artist": "Martin Solveig",
+    "score": 9.361,
+    "tags": "dance, house, electro, deep house, club, funky house, funk, energetic"
+   },
+   {
+    "artist": "Phats & Small",
+    "score": 9.206,
+    "tags": "house, dance, funky house, electronica, lounge, funk, 90s, disco house"
+   },
+   {
+    "artist": "Parov Stelar",
+    "score": 8.679,
+    "tags": "electro swing, electro, lounge, nu-jazz, downtempo, chillout, acid jazz, electronica"
+   },
+   {
+    "artist": "Jimi Tenor",
+    "score": 8.509,
+    "tags": "funk, electronica, synth, experimental, outlaw, jazz funk, 1990s"
+   },
+   {
+    "artist": "Modjo",
+    "score": 8.455,
+    "tags": "house, dance, french, pop, french house, chillout, electronica, party"
+   },
+   {
+    "artist": "Bonobo",
+    "score": 8.454,
+    "tags": "electronica, chillwave, chillout, downtempo, trip-hop, chill, lounge, ninja tune"
+   }
+  ]
+ },
+ "source": "Claude in the build session, looking at the photo with the cover evidence (same format the app asks the model for)"
+}

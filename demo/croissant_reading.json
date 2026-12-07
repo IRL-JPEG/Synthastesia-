@@ -1,0 +1,28 @@
+{
+ "seen": "A single golden croissant on a white background, laminated layers curling around a diagonal spine, with hand-drawn black lines crossing it.",
+ "refs": [
+  "Paris at dawn: the boulangerie before the cafes open",
+  "French touch, 1996 to 2000: filtered disco loops from the Roule and Crydamoure labels",
+  "late-1970s Paris disco records as sample sources",
+  "jazz manouche and the cafe trio: brushes, upright bass, swing guitar",
+  "liquid drum and bass's early-morning side: rolling, warm, jazzy"
+ ],
+ "evidence_used": "Klute (tagged drum and bass, early morning music) and Darkstar (uk garage, drum and bass) fit the morning, liquid side and I used them; Cashmere Cat, AlunaGeorge and Overseer look similar only because their covers are minimal images on white, so I ignored them.",
+ "sound_description": "french house, filter house, disco, jazzy, warm, funky, groovy, sampled, liquid drum and bass, early morning music",
+ "production": "French touch: sampled from a late-1970s disco record, low-pass filtered, side-chain pumped, warm tape saturation, a little vinyl crackle",
+ "roles": {
+  "kick": "a filtered disco kick drum sampled from a 1978 Paris disco record",
+  "snare": "a jazz snare drum played with wire brushes in a small Paris cafe",
+  "closed hat": "a brushed hi-hat from a jazz trio, played very close",
+  "open hat": "a disco open hi-hat sampled from vinyl",
+  "ride": "a dark jazz ride cymbal played with a soft stick",
+  "rim": "a cross-stick on a jazz snare drum",
+  "sub": "the lowest note of an upright double bass, deep and round",
+  "bass": "a filtered disco bass guitar played with a pick",
+  "keys": "a Fender Rhodes electric piano through a phaser, French touch",
+  "pad": "a filtered disco string section sampled from vinyl",
+  "pluck": "a gypsy jazz guitar, a single plucked note in manouche style",
+  "lead": "a French musette accordion"
+ },
+ "rewrite_brief": "Bring disco into the roller: off-beat open hats, octave-jumping bass and slow filter sweeps that open over several bars. For the softer versions borrow the cafe trio: swung ride, walking lines, keys comping in two."
+}

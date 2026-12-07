@@ -1,0 +1,188 @@
+{
+ "reading": {
+  "seen": "A bright, open-plan converted industrial loft with exposed white-painted brick, black steel columns and skylit roof trusses, pendant factory lamps, a grey sectional sofa, a rocking chair and a long dining table on pale painted floorboards.",
+  "refs": [
+   "2010s warehouse-conversion loft living, the gentrified post-industrial East London / Berlin Kreuzberg look",
+   "Klute-style 1990s atmospheric, minimal drum and bass (Commercial Suicide label sound)",
+   "Moderat and Modeselektor-era Berlin minimal techno and IDM, clean and hypnotic",
+   "2011-2013 post-dubstep and UK garage revival (AlunaGeorge, Darkstar, Disclosure-era): sparse, soft and polished",
+   "Ninja Tune downtempo and nu-jazz breakbeat (Amon Tobin's early jazz-sampled records)",
+   "Sunday-afternoon deep house and lounge listening in design-led spaces"
+  ],
+  "evidence_used": "I leaned on Klute, Moderat, Darkstar, AlunaGeorge and Amon Tobin, whose airy, minimal, atmospheric, UK-garage-to-DnB tags fit the open, reclaimed-industrial space. I ignored Flux Pavilion, Skepta, Plan B and Psilodump, because their loud, aggressive, brash dubstep, grime and breakcore doesn't match the calm, polished, spacious room.",
+  "sound_description": "Atmospheric minimal drum and bass and UK garage with post-dubstep, IDM and downtempo touches: warm, hypnotic, late-night and early-morning electronica with soft sub bass, jazzy keys, airy pads and chopped female vocals, in the style of 1990s Good Looking and Metalheadz-era liquid and 2010s Berlin electronica.",
+  "production": "Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.",
+  "roles": {
+   "kick": "a soft, round 909-style kick with a short click and a tight low thump, slightly saturated, dry",
+   "snare": "a crisp sampled breakbeat snare, like an Amen-style or Funky Drummer break snare, with a short bright room tail",
+   "clap": "a layered, soft 909-style clap with a short plate reverb, understated",
+   "rim": "a dry, woody 808-style rimshot with a short click",
+   "closed hat": "a thin, tight, crisp 909-style closed hi-hat, lightly swung, played in shuffled 16ths",
+   "open hat": "a sizzling 909 open hat with a medium decay, filtered slightly to sit back in the mix",
+   "ride": "a jazz ride cymbal sampled from a vinyl break, gently pinged, with a soft wash",
+   "crash": "a distant, soft, reversed crash cymbal with a long airy tail through a big hall reverb",
+   "shaker": "a fine, light, tight analog shaker loop with a subtle swing, high and quiet",
+   "perc": "a muted, warm, tuned conga or woodblock tap, sampled dry, with a short room ambience, in a minimal-techno style",
+   "sub": "a pure, clean sine-wave sub bass with a slow attack and gentle glide, deep and round, below 80 Hz",
+   "bass": "a warm, rounded, analog mono synth bass, like a Moog or a Juno bass, with a low-pass filter envelope and slight saturation, playing short syncopated notes",
+   "keys": "a warm Rhodes electric piano with soft tremolo and jazzy minor-ninth chords, recorded through a tape-saturated chorus, intimate",
+   "pad": "a wide, slow, airy analog string-machine pad with a long attack and release, softly filtered, like a Juno-106 pad in a high-ceilinged hall",
+   "pluck": "a short, glassy, muted FM or marimba-style pluck with a short decay and ping-pong delay, soft and melodic",
+   "lead": "a soft, mellow, filtered analog mono lead, with a gentle portamento and light vibrato, simple and restrained, in the style of 1990s atmospheric DnB",
+   "vocal": "a breathy, intimate, chopped and pitch-shifted female soul vocal sample, 'ooh' and 'ah' phrases with reverb and delay, UK garage style",
+   "fx": "a long, filtered white-noise sweep and a vinyl-crackle texture, with a soft room-tone swell and a distant reverb tail"
+  },
+  "rewrite_brief": "Thin the rhythm into a sparse, rolling, half-time or two-step feel with ghosted snares and a swung, shuffled hat pattern, leaving plenty of empty space and keeping the density low and the groove laid-back. Move the harmony to jazzy minor sevenths and ninths, with slow-moving chords and a restrained, syncopated bass, and build the arrangement gradually with long filter movements and pad swells, not drops."
+ },
+ "covers": {
+  "available": true,
+  "covers_indexed": 322,
+  "baseline_sim": 0.121,
+  "neighbours": [
+   {
+    "artist": "Wolfgun",
+    "album": "Physics",
+    "year": "2011",
+    "sim": 0.387,
+    "cover": "https://coverartarchive.org/release-group/cd35fb79-c856-495a-9f88-63f3a987cd81/front-250",
+    "tags": "edm, drum and bass"
+   },
+   {
+    "artist": "AlunaGeorge",
+    "album": "You Know You Like It",
+    "year": "2011",
+    "sim": 0.34,
+    "cover": "https://coverartarchive.org/release-group/c0967ca9-bda2-4969-80e3-c89cc7b4f983/front-250",
+    "tags": "uk garage, trip hop"
+   },
+   {
+    "artist": "Klute",
+    "album": "Right Or Wrong",
+    "year": "1996",
+    "sim": 0.309,
+    "cover": "https://coverartarchive.org/release-group/2e142425-8a73-4b0c-913c-ba671033a3ef/front-250",
+    "tags": "drum and bass, techno, early morning music, late night music, minimal, atmospheric, minimal techno, electronica"
+   },
+   {
+    "artist": "Darkstar",
+    "album": "News From Nowhere",
+    "year": "2013",
+    "sim": 0.298,
+    "cover": "https://coverartarchive.org/release-group/a4297806-b906-4720-a231-db636a6f767f/front-250",
+    "tags": "electronic music, glitch, dubstep, uk garage, drum and bass"
+   },
+   {
+    "artist": "Cashmere Cat",
+    "album": "Mirror Maru",
+    "year": "2012",
+    "sim": 0.295,
+    "cover": "https://coverartarchive.org/release-group/260fffbb-67af-4eaf-8d4f-d36adfaad8a3/front-250",
+    "tags": "electronic music, breakbeat"
+   },
+   {
+    "artist": "Moderat",
+    "album": "Auf Kosten der Gesundheit",
+    "year": "2003",
+    "sim": 0.292,
+    "cover": "https://coverartarchive.org/release-group/f546675a-29c4-3308-8e4a-93bc544f33a0/front-250",
+    "tags": "techno, idm, minimal, electronica, dubstep, hypnotic, beautiful, electro"
+   },
+   {
+    "artist": "Amon Tobin",
+    "album": "Creatures",
+    "year": "1996",
+    "sim": 0.292,
+    "cover": "https://coverartarchive.org/release-group/d8c1b86a-9f90-3965-9120-3f13b0cc43bb/front-250",
+    "tags": "trip hop, nu jazz, drum and bass, ninja tune, experimental, downtempo, electronica, idm"
+   },
+   {
+    "artist": "Flux Pavilion",
+    "album": "Nuke 'Em EP",
+    "year": "2009",
+    "sim": 0.288,
+    "cover": "https://coverartarchive.org/release-group/e1540820-1cb1-47a3-b2e6-4c4c185897d7/front-250",
+    "tags": "dubstep, miami bass"
+   },
+   {
+    "artist": "Fernanda Porto",
+    "album": "Fernanda Porto",
+    "year": "2002",
+    "sim": 0.283,
+    "cover": "https://coverartarchive.org/release-group/e8b7a4b0-e02d-32f6-b0e5-797fd1691d9c/front-250",
+    "tags": "drum and bass, brazilian, mpb, drum n bass, funk, world, female vocalists, breakbeat"
+   },
+   {
+    "artist": "Psilodump",
+    "album": "Party On!",
+    "year": "1997",
+    "sim": 0.272,
+    "cover": "https://coverartarchive.org/release-group/e91a4761-6482-4626-b618-f80ec3dca078/front-250",
+    "tags": "breakbeat, breakcore"
+   },
+   {
+    "artist": "Skepta",
+    "album": "Stupid EP",
+    "year": "2006",
+    "sim": 0.262,
+    "cover": "https://coverartarchive.org/release-group/f80eda64-787c-3adf-a34e-89078892346a/front-250",
+    "tags": "grime, hip hop music, uk garage, male vocalists, jam, hip-hop, great britain, dub step"
+   },
+   {
+    "artist": "Plan B",
+    "album": "Who Needs Actions When You Got Words",
+    "year": "2006",
+    "sim": 0.255,
+    "cover": "https://coverartarchive.org/release-group/f93b8f94-aa5a-37a4-8c9b-498c9fe16767/front-250",
+    "tags": "hip hop, drum and bass, soul, 2010s, rhythm and blues, male vocalists, alternative, r&b"
+   }
+  ]
+ },
+ "graph": {
+  "available": true,
+  "query": "Atmospheric minimal drum and bass and UK garage with post-dubstep, IDM and downtempo touches: warm, hypnotic, late-night and early-morning electronica with soft sub bass, jazzy keys, airy pads and chopped female vocals, in the style of 1990s Good Looking and Metalheadz-era liquid and 2010s Berlin electronica.",
+  "electronic_only": true,
+  "artists": [
+   {
+    "artist": "R\u00f6yksopp",
+    "score": 10.737,
+    "tags": "downtempo, chillout, electronica, ambient, norwegian, dance, trip-hop, electro"
+   },
+   {
+    "artist": "Faithless",
+    "score": 10.726,
+    "tags": "electronica, trip hop, dance, chillout, house, ambient, chill, downtempo"
+   },
+   {
+    "artist": "Burial",
+    "score": 10.396,
+    "tags": "dubstep, uk garage, ambient, experimental, electronica, dub, atmospheric, idm"
+   },
+   {
+    "artist": "Matthew Dear",
+    "score": 10.152,
+    "tags": "electropop, tech house, minimal, electronica, techno, minimal techno, pop, minimal house"
+   },
+   {
+    "artist": "Booka Shade",
+    "score": 10.076,
+    "tags": "tech house, minimal techno, minimal, electro, house, electronica, downtempo, chillout"
+   },
+   {
+    "artist": "Squarepusher",
+    "score": 10.066,
+    "tags": "breakbeat, ambient music, idm, electronica, experimental, drum and bass, drum n bass, ambient"
+   },
+   {
+    "artist": "Trentem\u00f8ller",
+    "score": 9.929,
+    "tags": "minimal, electro, electronica, minimal techno, ambient, chillout, danish, downtempo"
+   },
+   {
+    "artist": "DJ Krush",
+    "score": 9.829,
+    "tags": "turntablism, trip hop, downtempo, chillout, hip-hop, electronica, japanese, electro"
+   }
+  ]
+ },
+ "source": "claude-sonnet-5-5 via the API, 06 Dec 12:25"
+}

@@ -1,0 +1,16 @@
+{
+ "name": "lead-take2-6458",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, a single lead synth note one-shot, played once and then silence. Sound source: a French musette accordion. It is one short note on the pitch D#. Production: French touch: sampled from a late-1970s disco record, low-pass filtered, side-chain pumped, warm tape saturation, a little vinyl crackle. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "3",
+ "seed": "2165844601",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "lead",
+ "take": 2,
+ "seconds": 4.9,
+ "credits": 8,
+ "job": "03ea8ab6de5961a22cc45f20007afc560ebccde40237bf8d102f49df98540575"
+}

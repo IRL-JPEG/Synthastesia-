@@ -1,0 +1,105 @@
+{
+ "picks": {
+  "t1": {
+   "clap": "clap/1/7",
+   "closed hat": "closed hat/1/4",
+   "crash": "crash/1/2",
+   "kick": "kick/1/6",
+   "open hat": "open hat/1/1",
+   "rim": "rim/1/3",
+   "shaker": "shaker/1/15",
+   "snare": "snare/1/7"
+  },
+  "t3": {
+   "keys": "keys/1/1"
+  },
+  "t4": {
+   "pad": "pad/1/1"
+  },
+  "t5": {
+   "vocal": "vocal/1/1"
+  },
+  "t2": {
+   "bass": "bass/1/1"
+  }
+ },
+ "focus": [],
+ "prompts": [
+  {
+   "track": "Drums",
+   "voice": "clap",
+   "source": "a layered, soft 909-style clap with a short plate reverb, understated",
+   "prompt": "TrackType: SFX, 4 different hand clap one-shots played one at a time, each followed by a second of silence. Sound source: a layered, soft 909-style clap with a short plate reverb, understated. Each is one tight clap. Production: Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.. Isolated samples for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Drums",
+   "voice": "closed hat",
+   "source": "a thin, tight, crisp 909-style closed hi-hat, lightly swung, played in shuffled 16ths",
+   "prompt": "TrackType: SFX, 4 different closed hi-hat one-shots played one at a time, each followed by a second of silence. Sound source: a thin, tight, crisp 909-style closed hi-hat, lightly swung, played in shuffled 16ths. Each is one tight tick with a very fast decay. Production: Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.. Isolated samples for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Drums",
+   "voice": "crash",
+   "source": "a distant, soft, reversed crash cymbal with a long airy tail through a big hall reverb",
+   "prompt": "TrackType: SFX, 4 different crash cymbal one-shots played one at a time, each followed by a second of silence. Sound source: a distant, soft, reversed crash cymbal with a long airy tail through a big hall reverb. Each is one splash that fades. Production: Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.. Isolated samples for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Drums",
+   "voice": "kick",
+   "source": "a soft, round 909-style kick with a short click and a tight low thump, slightly saturated, dry",
+   "prompt": "TrackType: SFX, 4 different kick drum one-shots played one at a time, each followed by a second of silence. Sound source: a soft, round 909-style kick with a short click and a tight low thump, slightly saturated, dry. Each is one low thump with a fast attack. Production: Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.. Isolated samples for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Drums",
+   "voice": "open hat",
+   "source": "a sizzling 909 open hat with a medium decay, filtered slightly to sit back in the mix",
+   "prompt": "TrackType: SFX, 4 different open hi-hat one-shots played one at a time, each followed by a second of silence. Sound source: a sizzling 909 open hat with a medium decay, filtered slightly to sit back in the mix. Each is one short sizzle that fades. Production: Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.. Isolated samples for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Drums",
+   "voice": "rim",
+   "source": "a dry, woody 808-style rimshot with a short click",
+   "prompt": "TrackType: SFX, 4 different rimshot one-shots played one at a time, each followed by a second of silence. Sound source: a dry, woody 808-style rimshot with a short click. Each is one dry click. Production: Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.. Isolated samples for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Drums",
+   "voice": "shaker",
+   "source": "a fine, light, tight analog shaker loop with a subtle swing, high and quiet",
+   "prompt": "TrackType: SFX, 4 different shaker one-shots played one at a time, each followed by a second of silence. Sound source: a fine, light, tight analog shaker loop with a subtle swing, high and quiet. Each is one short shake. Production: Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.. Isolated samples for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Drums",
+   "voice": "snare",
+   "source": "a crisp sampled breakbeat snare, like an Amen-style or Funky Drummer break snare, with a short bright room tail",
+   "prompt": "TrackType: SFX, 4 different snare drum one-shots played one at a time, each followed by a second of silence. Sound source: a crisp sampled breakbeat snare, like an Amen-style or Funky Drummer break snare, with a short bright room tail. Each is one sharp crack. Production: Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.. Isolated samples for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Bass",
+   "voice": "bass",
+   "source": "a warm, rounded, analog mono synth bass, like a Moog or a Juno bass, with a low-pass filter envelope and slight saturation, playing short syncopated notes",
+   "prompt": "TrackType: SFX, a single bass note one-shot, played once and then silence. Sound source: a warm, rounded, analog mono synth bass, like a Moog or a Juno bass, with a low-pass filter envelope and slight saturation, playing short syncopated notes. It is one held for two seconds note on the pitch D. Production: Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.. Isolated sample for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Rhodes",
+   "voice": "keys",
+   "source": "a warm Rhodes electric piano with soft tremolo and jazzy minor-ninth chords, recorded through a tape-saturated chorus, intimate",
+   "prompt": "TrackType: SFX, a single keyboard note one-shot, played once and then silence. Sound source: a warm Rhodes electric piano with soft tremolo and jazzy minor-ninth chords, recorded through a tape-saturated chorus, intimate. It is one short note on the pitch E. Production: Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.. Isolated sample for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Pad",
+   "voice": "pad",
+   "source": "a wide, slow, airy analog string-machine pad with a long attack and release, softly filtered, like a Juno-106 pad in a high-ceilinged hall",
+   "prompt": "TrackType: SFX, a single pad note one-shot, played once and then silence. Sound source: a wide, slow, airy analog string-machine pad with a long attack and release, softly filtered, like a Juno-106 pad in a high-ceilinged hall. It is one held for two seconds note on the pitch F. Production: Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.. Isolated sample for a sampler, no music, no rhythm, no other instruments."
+  },
+  {
+   "track": "Vocal hook",
+   "voice": "vocal",
+   "source": "a breathy, intimate, chopped and pitch-shifted female soul vocal sample, 'ooh' and 'ah' phrases with reverb and delay, UK garage style",
+   "prompt": "TrackType: SFX, a single sung vocal note one-shot, played once and then silence. Sound source: a breathy, intimate, chopped and pitch-shifted female soul vocal sample, 'ooh' and 'ah' phrases with reverb and delay, UK garage style. It is one held for two seconds note on the pitch E. Production: Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.. Isolated sample for a sampler, no music, no rhythm, no other instruments."
+  }
+ ],
+ "production": "Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.",
+ "deck": [
+  "ac705fdc"
+ ]
+}

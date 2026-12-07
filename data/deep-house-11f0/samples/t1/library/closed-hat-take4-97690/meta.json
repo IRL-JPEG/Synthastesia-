@@ -1,0 +1,16 @@
+{
+ "name": "closed hat-take4-97690",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different closed hi-hat one-shots played one at a time, each followed by a second of silence. Sound source: a crisp, thin, ticking hi-hat with a slight swing, from a sampled 909-style closed hat, high-passed. Each is one tight tick with a very fast decay. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "1669312573",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "closed hat",
+ "take": 4,
+ "seconds": 5.6,
+ "credits": 8,
+ "job": "4c54e8b5ae3c9e8f1e46b31a909f921dd91ed45dd82c86dc7a774dc8c0f26fc8"
+}

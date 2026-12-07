@@ -1,0 +1,16 @@
+{
+ "name": "pad-take2-78046",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, a single pad note one-shot, played once and then silence. Sound source: a wide, cold, glassy analogue-style string pad with a slow filter sweep and a long tiled-hall reverb, as in post-dubstep. It is one held for two seconds note on the pitch C. Production: In the style of Four Tet and Floating Points-style playful, rounded UK house and broken beat; Darkstar and Hyperdub-style wistful, glitchy 2-step. Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "3",
+ "seed": "1287763943",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "pad",
+ "take": 2,
+ "seconds": 3.4,
+ "credits": 8,
+ "job": "da4d866026c8c9b06efd9bf890b2ba4d30636b2b2bc8e74958d216caa0756dd8"
+}

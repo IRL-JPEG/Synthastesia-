@@ -1,0 +1,16 @@
+{
+ "name": "pad-take1-92490",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, a single pad note one-shot, played once and then silence. Sound source: a filtered disco string section sampled from vinyl. It is one held for two seconds note on the pitch F. Production: French touch: sampled from a late-1970s disco record, low-pass filtered, side-chain pumped, warm tape saturation, a little vinyl crackle. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "3",
+ "seed": "4133519579",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "pad",
+ "take": 1,
+ "seconds": 5.2,
+ "credits": 8,
+ "job": "db6d6b8e39e92559e34e00a86d00c9232a21fd8d6efb152a8070acaed420da85"
+}

@@ -1,0 +1,188 @@
+{
+ "reading": {
+  "seen": "A vast, dark abandoned industrial hall with shafts of light falling through skylights onto a wet concrete floor, with old machinery and rail tracks receding into the gloom.",
+  "refs": [
+   "Berlin warehouse techno in a disused power station, Tresor and Berghain-style",
+   "mid-90s dark atmospheric drum and bass: Klute, Goldie's Timeless, Metalheadz",
+   "dub techno chords with long tape-delay tails, Basic Channel and Chain Reaction",
+   "UK warehouse rave and industrial-ruin free-party culture",
+   "Detroit-via-Sheffield bleep and industrial techno, Warp's early Artificial Intelligence era",
+   "dark minimal techno and dubstep: Burial, Shackleton, Pinch, early DMZ"
+  ],
+  "evidence_used": "I leaned on Klute, Goldie and Venetian Snares for the dark, atmospheric, techno-leaning drum and bass and the cavernous mood. I ignored Modestep, Kill The Noise, Wolfgun and the grime and UK garage covers because their loud, bright, aggressive or MC-driven sound doesn't suit an empty, silent, reverberant hall.",
+  "sound_description": "dark atmospheric drum and bass, minimal techno and dub techno, industrial, cavernous, late night, ambient, electronica, 90s, with sparse metallic percussion and deep sub bass.",
+  "production": "1990s rave-era hardware sound: sampled breaks and an E-mu SP-1200 or Akai S950 grit, 909 and 808 drum machines, tape saturation, spring and plate reverb with huge concrete-hall decay, dub-style delay throws, dark low-passed filtering, dry close sounds against a wide wet room tail.",
+  "roles": {
+   "kick": "a deep, round TR-909 style techno kick, low-passed and slightly saturated, with a short tail that booms in a large empty warehouse",
+   "snare": "a tight, dry sampled breakbeat snare, like an Amen or Funky Drummer break chopped on an Akai S950, with a long gated plate reverb tail",
+   "clap": "a dark 909 clap drenched in cavernous reverb, filtered so only the low mids remain",
+   "rim": "a short, clicky 808 rimshot, dry and sparse, with a faint metallic ring",
+   "closed hat": "a thin, crisp 909 closed hi-hat, slightly bit-crushed, played with a shuffling, ghosted pattern",
+   "open hat": "a hissy 909 open hi-hat, high-passed and decaying into reverb, like steam escaping from a pipe",
+   "ride": "a worn, shimmering sampled ride cymbal from a vintage jungle break, low in the mix and washed with reverb",
+   "crash": "a distant, heavily reverbed metal crash with a slow decay, like a steel sheet dropped in a large hangar",
+   "shaker": "a soft, dry analogue-style shaker with a subtle swing, tape-saturated and quiet",
+   "perc": "metallic industrial percussion: struck steel pipes and anvil-like clanks, pitched down, with long echo and a wide room tail",
+   "sub": "a pure sine-wave sub bass, like a Roland TR-808 bass drum tuned low, with slow, long notes that rumble under the mix",
+   "bass": "a dark, growling reese bass built from detuned sawtooth oscillators, slowly filtered and phased in the style of mid-90s Metalheadz drum and bass",
+   "keys": "a dub techno chord stab from a Roland Juno-106 or an electric piano, with tape delay and spring reverb, minor 7th voicing, dull and muted",
+   "pad": "a cold, evolving analogue string pad, like a Roland JV-1080 or an Oberheim, with low-passed filtering and a long hall reverb, hovering and dark",
+   "pluck": "a short, muted, sequenced bleep pluck from a Roland SH-101 or a Juno, with a tight filter envelope and a long dub echo",
+   "lead": "a sparse, mournful analogue synth lead, a single filtered square wave with slow vibrato and heavy delay, drifting in the distance",
+   "vocal": "a faint, pitched-down, whispered vocal sample or a distant sampled voice, buried in reverb and tape echo, with indistinct words like a transmission in an empty factory",
+   "fx": "a long, rumbling industrial drone, with distant machine hum, dripping water, and reverberant metallic creaks, as if recorded inside a derelict factory"
+  },
+  "rewrite_brief": "Thin the rhythm out into a sparse, rolling 170 bpm or hypnotic 130 bpm pattern with plenty of space, ghost-note breaks, and long gaps for reverb tails to ring out. Use minor modes with a dark minor 7th or a single drone note, keep the melody minimal with one or two notes repeated or slowly shifting, and build the arrangement through filter movement and delay throws instead of adding new parts."
+ },
+ "covers": {
+  "available": true,
+  "covers_indexed": 322,
+  "baseline_sim": 0.22,
+  "neighbours": [
+   {
+    "artist": "Modestep",
+    "album": "Evolution Theory",
+    "year": "2013",
+    "sim": 0.447,
+    "cover": "https://coverartarchive.org/release-group/7e02c366-6719-4af7-81a3-48936d90f527/front-250",
+    "tags": "dubstep, hard rock"
+   },
+   {
+    "artist": "Wolfgun",
+    "album": "Physics",
+    "year": "2011",
+    "sim": 0.422,
+    "cover": "https://coverartarchive.org/release-group/cd35fb79-c856-495a-9f88-63f3a987cd81/front-250",
+    "tags": "edm, drum and bass"
+   },
+   {
+    "artist": "AlunaGeorge",
+    "album": "You Know You Like It",
+    "year": "2011",
+    "sim": 0.393,
+    "cover": "https://coverartarchive.org/release-group/c0967ca9-bda2-4969-80e3-c89cc7b4f983/front-250",
+    "tags": "uk garage, trip hop"
+   },
+   {
+    "artist": "Psilodump",
+    "album": "Party On!",
+    "year": "1997",
+    "sim": 0.379,
+    "cover": "https://coverartarchive.org/release-group/e91a4761-6482-4626-b618-f80ec3dca078/front-250",
+    "tags": "breakbeat, breakcore"
+   },
+   {
+    "artist": "Kill The Noise",
+    "album": "Kill Kill Kill",
+    "year": "2011",
+    "sim": 0.375,
+    "cover": "https://coverartarchive.org/release-group/f7e1d217-dc25-4f6e-b4dd-4ef01ba1fe26/front-250",
+    "tags": "electro house, dubstep"
+   },
+   {
+    "artist": "Dub FX",
+    "album": "Everythinks a Ripple",
+    "year": "2009",
+    "sim": 0.373,
+    "cover": "https://coverartarchive.org/release-group/c8f5d6d9-1b36-47fd-9045-3ac033b20932/front-250",
+    "tags": "hip hop music, dubstep"
+   },
+   {
+    "artist": "Klute",
+    "album": "Right Or Wrong",
+    "year": "1996",
+    "sim": 0.372,
+    "cover": "https://coverartarchive.org/release-group/2e142425-8a73-4b0c-913c-ba671033a3ef/front-250",
+    "tags": "drum and bass, techno, early morning music, late night music, minimal, atmospheric, minimal techno, electronica"
+   },
+   {
+    "artist": "Venetian Snares",
+    "album": "Subvert!",
+    "year": "1998",
+    "sim": 0.359,
+    "cover": "https://coverartarchive.org/release-group/26e55f7f-4095-308e-b2d5-74afe96ed4bf/front-250",
+    "tags": "breakcore, intelligent dance music, idm, experimental, glitch, electronica, ambient, drum and bass"
+   },
+   {
+    "artist": "Sway",
+    "album": "Two Fingers",
+    "year": "2009",
+    "sim": 0.356,
+    "cover": "https://coverartarchive.org/release-group/38f6cabc-e864-39c8-969d-4dfc30d74c0a/front-250",
+    "tags": "grime music, british hip hop, grime, uk garage, uk grime, garage, 00s, hip-hop"
+   },
+   {
+    "artist": "Skepta",
+    "album": "Stupid EP",
+    "year": "2006",
+    "sim": 0.349,
+    "cover": "https://coverartarchive.org/release-group/f80eda64-787c-3adf-a34e-89078892346a/front-250",
+    "tags": "grime, hip hop music, uk garage, male vocalists, jam, hip-hop, great britain, dub step"
+   },
+   {
+    "artist": "Goldie",
+    "album": "Timeless",
+    "year": "1995",
+    "sim": 0.349,
+    "cover": "https://coverartarchive.org/release-group/7a752bd0-8ef8-3811-96c9-5cf53535152e/front-250",
+    "tags": "drum and bass, drum n bass, electronica, drum  bass, techno, ambient, atmospheric, chillout"
+   },
+   {
+    "artist": "X-Ecutioners",
+    "album": "Raida's Theme (Remix)",
+    "year": "1998",
+    "sim": 0.348,
+    "cover": "https://coverartarchive.org/release-group/5d233905-aaef-48d1-8564-81ef90eeb1e9/front-250",
+    "tags": "turntablism, hip hop music, hip-hop, breakbeat, underground hip hop, true hip hop, electronica"
+   }
+  ]
+ },
+ "graph": {
+  "available": true,
+  "query": "dark atmospheric drum and bass, minimal techno and dub techno, industrial, cavernous, late night, ambient, electronica, 90s, with sparse metallic percussion and deep sub bass.",
+  "electronic_only": true,
+  "artists": [
+   {
+    "artist": "Venetian Snares",
+    "score": 9.65,
+    "tags": "breakcore, intelligent dance music, idm, experimental, glitch, electronica, ambient, drum and bass"
+   },
+   {
+    "artist": "Squarepusher",
+    "score": 9.608,
+    "tags": "breakbeat, ambient music, idm, electronica, experimental, drum and bass, drum n bass, ambient"
+   },
+   {
+    "artist": "Shpongle",
+    "score": 9.368,
+    "tags": "ambient, goa trance, psychedelic, goa, electronica, chillout, downtempo, chill"
+   },
+   {
+    "artist": "Infected Mushroom",
+    "score": 9.268,
+    "tags": "psychedelic trance, electronica, psychedelic, goa, techno, electro, goa trance, dance"
+   },
+   {
+    "artist": "Ugress",
+    "score": 9.22,
+    "tags": "electronica, trip hop, norwegian, instrumental, happy, downtempo, chillout, 80s groove"
+   },
+   {
+    "artist": "Aphex Twin",
+    "score": 8.903,
+    "tags": "idm, acid techno, ambient, electronica, experimental, techno, instrumental, experimental techno"
+   },
+   {
+    "artist": "R\u00f6yksopp",
+    "score": 8.766,
+    "tags": "downtempo, chillout, electronica, ambient, norwegian, dance, trip-hop, electro"
+   },
+   {
+    "artist": "DJ Krush",
+    "score": 8.661,
+    "tags": "turntablism, trip hop, downtempo, chillout, hip-hop, electronica, japanese, electro"
+   }
+  ]
+ },
+ "source": "claude-sonnet-5-5 via the API, 06 Dec 12:28"
+}

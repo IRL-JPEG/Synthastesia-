@@ -1,0 +1,16 @@
+{
+ "name": "kick-take2-56316",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different kick drum one-shots played one at a time, each followed by a second of silence. Sound source: a soft, round 2-step garage kick with a short sine thump, sampled from a vintage drum machine and lightly saturated. Each is one low thump with a fast attack. Production: In the style of Four Tet and Floating Points-style playful, rounded UK house and broken beat; Darkstar and Hyperdub-style wistful, glitchy 2-step. Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "85175962",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "kick",
+ "take": 2,
+ "seconds": 5.3,
+ "credits": 8,
+ "job": "cb6f714e7863a6d1cbcf0ac7474e27b8357ee651adcb32f8c8e0cc23dea783b4"
+}

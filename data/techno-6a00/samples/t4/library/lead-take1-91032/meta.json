@@ -1,0 +1,16 @@
+{
+ "name": "lead-take1-91032",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, a single lead synth note one-shot, played once and then silence. Sound source: a sparse, mournful analogue synth lead, a single filtered square wave with slow vibrato and heavy delay, drifting in the distance. It is one short note on the pitch C. Production: In the style of dark minimal techno and dubstep: Burial, Shackleton, Pinch, early DMZ. 1990s rave-era hardware sound: sampled breaks and an E-mu SP-1200 or Akai S950 grit, 909 and 808 drum machines, tape saturation, spring and plate reverb with huge concrete-hall decay, dub-style delay throws, dark low-passed filtering, dry close sounds against a wide wet room tail.. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "3",
+ "seed": "634599800",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "lead",
+ "take": 1,
+ "seconds": 5.2,
+ "credits": 8,
+ "job": "694cf59a3791a1ce0997ec646230100472d7c62111fae63b478f5a4491545597"
+}

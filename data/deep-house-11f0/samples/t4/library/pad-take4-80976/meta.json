@@ -1,0 +1,16 @@
+{
+ "name": "pad-take4-80976",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, a single pad note one-shot, played once and then silence. Sound source: a wide, cold, glassy analogue-style string pad with a slow filter sweep and a long tiled-hall reverb, as in post-dubstep. It is one held for two seconds note on the pitch F. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "3",
+ "seed": "1275680175",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "pad",
+ "take": 4,
+ "seconds": 3.4,
+ "credits": 8,
+ "job": "370ce3c195166781ccbdb503ffa67a3216c54556ffc0790c90dc0ce650ef4fb9"
+}

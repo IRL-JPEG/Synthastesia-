@@ -1,0 +1,26 @@
+{
+ "bass": [
+  {
+   "id": "bass/1/1",
+   "voice": "bass",
+   "take": 1,
+   "n": 1,
+   "url": "hits/bass/take1-1.wav",
+   "root": 39.97,
+   "seconds": 2.6,
+   "centroid_hz": 93,
+   "sounds_like": "kick"
+  },
+  {
+   "id": "bass/2/1",
+   "voice": "bass",
+   "take": 2,
+   "n": 1,
+   "url": "hits/bass/take2-1.wav",
+   "root": 40.04,
+   "seconds": 2.433,
+   "centroid_hz": 117,
+   "sounds_like": "kick"
+  }
+ ]
+}

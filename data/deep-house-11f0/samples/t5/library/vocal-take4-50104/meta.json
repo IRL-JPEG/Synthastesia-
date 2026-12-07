@@ -1,0 +1,16 @@
+{
+ "name": "vocal-take4-50104",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, a single sung vocal note one-shot, played once and then silence. Sound source: a pitched-up, formant-shifted, chopped female R&B vocal sample with breathy 'ooh' and 'ah' syllables, drenched in reverb. It is one held for two seconds note on the pitch F#. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "3",
+ "seed": "2127458444",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "vocal",
+ "take": 4,
+ "seconds": 3.4,
+ "credits": 8,
+ "job": "02a29d3e6c181082c323fb2f135245f35ccba70c3c15abb7a0e849a0083bd0db"
+}

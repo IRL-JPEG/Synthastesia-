@@ -1,0 +1,29 @@
+{
+ "deck": [
+  "c1dd51f0"
+ ],
+ "picks": {
+  "t2": {
+   "bass": "bass/1/1"
+  },
+  "t3": {
+   "keys": "keys/1/1"
+  },
+  "t4": {
+   "vocal": "vocal/1/1"
+  },
+  "t5": {
+   "pad": "pad/1/1"
+  },
+  "t1": {
+   "clap": "clap/1/1",
+   "closed hat": "closed hat/1/2",
+   "crash": "crash/1/1",
+   "kick": "kick/1/1",
+   "open hat": "open hat/1/1",
+   "rim": "rim/1/1",
+   "shaker": "shaker/1/1",
+   "snare": "snare/1/1"
+  }
+ }
+}

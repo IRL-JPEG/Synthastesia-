@@ -1,0 +1,16 @@
+{
+ "name": "closed hat-take1-47235",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different closed hi-hat one-shots played one at a time, each followed by a second of silence. Sound source: a brushed hi-hat from a jazz trio, played very close. Each is one tight tick with a very fast decay. Production: French touch: sampled from a late-1970s disco record, low-pass filtered, side-chain pumped, warm tape saturation, a little vinyl crackle. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "1146875892",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "closed hat",
+ "take": 1,
+ "seconds": 4.7,
+ "credits": 8,
+ "job": "5123b750647f326308b5d02e685d44fe812ef3aa2492c911c6ed4c2fe02e2e2e"
+}

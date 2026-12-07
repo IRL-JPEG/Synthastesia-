@@ -1,0 +1,16 @@
+{
+ "name": "bass-take2-83262",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, a single bass note one-shot, played once and then silence. Sound source: a rounded, slightly wobbly mid-bass in the style of a Reese-lite, softly filtered, with fast 2-step-style note stabs. It is one held for two seconds note on the pitch F. Production: In the style of Four Tet and Floating Points-style playful, rounded UK house and broken beat; Darkstar and Hyperdub-style wistful, glitchy 2-step. Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "3",
+ "seed": "435628402",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "bass",
+ "take": 2,
+ "seconds": 3.3,
+ "credits": 8,
+ "job": "a9390de651ee2ed93e20e990c9aa6df73fdc9f5f08d4888f0d84c64fd10d5740"
+}

@@ -1,0 +1,16 @@
+{
+ "name": "snare-take4-63815",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different snare drum one-shots played one at a time, each followed by a second of silence. Sound source: a tight, snappy garage snare with a short, bright plate reverb tail, layered with a soft, papery rimshot transient. Each is one sharp crack. Production: Early-2010s UK bedroom-studio sound: sampled and bitcrushed drum hits, soft tape-like saturation, gentle sidechain, short bright plate reverb over a long cold tiled-tunnel tail, clean and spacious mix with dry, close low end.. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "621822015",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "snare",
+ "take": 4,
+ "seconds": 4.0,
+ "credits": 8,
+ "job": "a0a20bf24827f9a47424f795aa165d99d4bcb929382e6eb14cd9b1a02c5c1c3c"
+}

@@ -1,0 +1,37 @@
+{
+ "t1": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "kit:909"
+ },
+ "t2": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:acoustic_grand_piano"
+ },
+ "t3": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:electric_bass_finger"
+ },
+ "t4": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:pad_1_new_age"
+ },
+ "t5": {
+  "v": 0,
+  "s": "synth",
+  "m": false,
+  "so": false,
+  "base": "inst:choir_aahs"
+ }
+}

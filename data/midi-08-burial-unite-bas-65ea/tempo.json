@@ -1,0 +1,30 @@
+{
+ "as_written": {
+  "bpm": 120.0,
+  "offset_s": 1.3698,
+  "fit": 0.748,
+  "score": 0.515
+ },
+ "candidates": [
+  {
+   "bpm": 120.0,
+   "offset_s": 1.3698,
+   "fit": 0.748,
+   "score": 0.515
+  },
+  {
+   "bpm": 135.0,
+   "offset_s": 0.6944,
+   "fit": 0.639,
+   "score": 0.215
+  },
+  {
+   "bpm": 160.0,
+   "offset_s": 0.7148,
+   "fit": 0.674,
+   "score": 0.095
+  }
+ ],
+ "recommend": "keep",
+ "tempo_in_file": false
+}

@@ -1,0 +1,16 @@
+{
+ "name": "clap-take1-60761",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different hand clap one-shots played one at a time, each followed by a second of silence. Sound source: a dark 909 clap drenched in cavernous reverb, filtered so only the low mids remain. Each is one tight clap. Production: 1990s rave-era hardware sound: sampled breaks and an E-mu SP-1200 or Akai S950 grit, 909 and 808 drum machines, tape saturation, spring and plate reverb with huge concrete-hall decay, dub-style delay throws, dark low-passed filtering, dry close sounds against a wide wet room tail.. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "1915274913",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "clap",
+ "take": 1,
+ "seconds": 5.4,
+ "credits": 8,
+ "job": "f030bd0a55cb711583101110a733bea1b645162fa22678543e1e3c61e79cbfc9"
+}

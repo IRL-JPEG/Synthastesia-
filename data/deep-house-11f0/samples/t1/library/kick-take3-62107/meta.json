@@ -1,0 +1,16 @@
+{
+ "name": "kick-take3-62107",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different kick drum one-shots played one at a time, each followed by a second of silence. Sound source: a soft, round 909-style kick with a short click and a tight low thump, slightly saturated, dry. Each is one low thump with a fast attack. Production: Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "104766740",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "kick",
+ "take": 3,
+ "seconds": 6.7,
+ "credits": 8,
+ "job": "0707d4a9616ceff4e4b0fd58c490623ad077fe08b2f24b1ec38c17fbaf53fdae"
+}

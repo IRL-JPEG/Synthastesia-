@@ -1,0 +1,610 @@
+{
+ "credit": "Melodic instruments: FluidR3_GM soundfont by Frank Wen, CC BY 3.0, via gleitz/midi-js-soundfonts. Drum kits: synthesised for Imago studio.",
+ "drums": {
+  "808": {
+   "label": "808 style"
+  },
+  "909": {
+   "label": "909 style"
+  },
+  "jungle": {
+   "label": "Jungle break"
+  },
+  "lofi": {
+   "label": "Lo-fi break"
+  }
+ },
+ "instruments": {
+  "electric_bass_finger": {
+   "label": "Finger bass",
+   "roles": [
+    "bass",
+    "sub"
+   ],
+   "notes": [
+    24,
+    27,
+    30,
+    33,
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60
+   ]
+  },
+  "synth_bass_1": {
+   "label": "Synth bass 1",
+   "roles": [
+    "bass",
+    "sub"
+   ],
+   "notes": [
+    24,
+    27,
+    30,
+    33,
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60
+   ]
+  },
+  "synth_bass_2": {
+   "label": "Synth bass 2",
+   "roles": [
+    "bass"
+   ],
+   "notes": [
+    24,
+    27,
+    30,
+    33,
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60
+   ]
+  },
+  "fretless_bass": {
+   "label": "Fretless bass",
+   "roles": [
+    "bass"
+   ],
+   "notes": [
+    24,
+    27,
+    30,
+    33,
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60
+   ]
+  },
+  "electric_piano_1": {
+   "label": "Electric piano (Rhodes)",
+   "roles": [
+    "keys",
+    "pad"
+   ],
+   "notes": [
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84,
+    87,
+    90,
+    93,
+    96
+   ]
+  },
+  "electric_piano_2": {
+   "label": "Electric piano (FM)",
+   "roles": [
+    "keys"
+   ],
+   "notes": [
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84,
+    87,
+    90,
+    93,
+    96
+   ]
+  },
+  "acoustic_grand_piano": {
+   "label": "Grand piano",
+   "roles": [
+    "keys"
+   ],
+   "notes": [
+    33,
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84,
+    87,
+    90,
+    93,
+    96,
+    99
+   ]
+  },
+  "drawbar_organ": {
+   "label": "Organ",
+   "roles": [
+    "keys",
+    "pad"
+   ],
+   "notes": [
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84,
+    87,
+    90,
+    93,
+    96
+   ]
+  },
+  "pad_2_warm": {
+   "label": "Warm pad",
+   "roles": [
+    "pad",
+    "keys"
+   ],
+   "notes": [
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84,
+    87,
+    90,
+    93,
+    96
+   ]
+  },
+  "string_ensemble_1": {
+   "label": "Strings",
+   "roles": [
+    "pad"
+   ],
+   "notes": [
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84,
+    87,
+    90,
+    93,
+    96
+   ]
+  },
+  "pad_3_polysynth": {
+   "label": "Polysynth pad",
+   "roles": [
+    "pad",
+    "keys"
+   ],
+   "notes": [
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84,
+    87,
+    90,
+    93,
+    96
+   ]
+  },
+  "pad_1_new_age": {
+   "label": "Glass pad",
+   "roles": [
+    "pad"
+   ],
+   "notes": [
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84,
+    87,
+    90,
+    93,
+    96
+   ]
+  },
+  "pizzicato_strings": {
+   "label": "Pizzicato",
+   "roles": [
+    "pluck"
+   ],
+   "notes": [
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84,
+    87,
+    90,
+    93,
+    96
+   ]
+  },
+  "electric_guitar_clean": {
+   "label": "Clean guitar",
+   "roles": [
+    "pluck",
+    "lead"
+   ],
+   "notes": [
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84,
+    87
+   ]
+  },
+  "marimba": {
+   "label": "Marimba",
+   "roles": [
+    "pluck"
+   ],
+   "notes": [
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84,
+    87,
+    90,
+    93,
+    96
+   ]
+  },
+  "kalimba": {
+   "label": "Kalimba",
+   "roles": [
+    "pluck"
+   ],
+   "notes": [
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84,
+    87,
+    90,
+    93,
+    96
+   ]
+  },
+  "lead_2_sawtooth": {
+   "label": "Saw lead",
+   "roles": [
+    "lead",
+    "pluck"
+   ],
+   "notes": [
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84,
+    87,
+    90,
+    93,
+    96,
+    99
+   ]
+  },
+  "lead_1_square": {
+   "label": "Square lead",
+   "roles": [
+    "lead"
+   ],
+   "notes": [
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84,
+    87,
+    90,
+    93,
+    96,
+    99
+   ]
+  },
+  "flute": {
+   "label": "Flute",
+   "roles": [
+    "lead"
+   ],
+   "notes": [
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84,
+    87,
+    90,
+    93,
+    96
+   ]
+  },
+  "trumpet": {
+   "label": "Trumpet",
+   "roles": [
+    "lead"
+   ],
+   "notes": [
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84,
+    87
+   ]
+  },
+  "choir_aahs": {
+   "label": "Choir aahs",
+   "roles": [
+    "vocal",
+    "pad"
+   ],
+   "notes": [
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84
+   ]
+  },
+  "voice_oohs": {
+   "label": "Voice oohs",
+   "roles": [
+    "vocal"
+   ],
+   "notes": [
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84
+   ]
+  },
+  "synth_choir": {
+   "label": "Synth voice",
+   "roles": [
+    "vocal",
+    "pad"
+   ],
+   "notes": [
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84
+   ]
+  }
+ }
+}

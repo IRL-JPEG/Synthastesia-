@@ -1,0 +1,103 @@
+{
+ "available": true,
+ "covers_indexed": 322,
+ "baseline_sim": 0.2,
+ "neighbours": [
+  {
+   "artist": "Riva Starr",
+   "album": "Bubble",
+   "year": "2008",
+   "sim": 0.451,
+   "cover": "https://coverartarchive.org/release-group/6fa013e0-b5af-4a7f-9a26-5d9e77160519/front-250",
+   "tags": "big beat, dance, electronica, techno, house, breakbeat, electro, alternative"
+  },
+  {
+   "artist": "Sub Focus",
+   "album": "Sub Focus",
+   "year": "2009",
+   "sim": 0.437,
+   "cover": "https://coverartarchive.org/release-group/5fc4e84f-d097-493e-acb0-1dc4a102d349/front-250",
+   "tags": "drum and bass, electro house, drum n bass, dubstep, breakbeat, drum  bass, drum 'n' bass, liquid funk"
+  },
+  {
+   "artist": "Amanda Wilson",
+   "album": "Keep This Fire Burning",
+   "year": "2008",
+   "sim": 0.366,
+   "cover": "https://coverartarchive.org/release-group/9e06cfee-0487-4e16-a67e-b1be3976513b/front-250",
+   "tags": "dance, house, electronica, club, vocal house, funky house, house society, female vocalists"
+  },
+  {
+   "artist": "Fox Stevenson",
+   "album": "Anyone Out There EP",
+   "year": "2013",
+   "sim": 0.348,
+   "cover": "https://coverartarchive.org/release-group/92fa5367-4df9-48e4-b981-aee8e462240d/front-250",
+   "tags": "dubstep, electro house"
+  },
+  {
+   "artist": "Drumattic Twins",
+   "album": "Drumattical",
+   "year": "2002",
+   "sim": 0.348,
+   "cover": "https://coverartarchive.org/release-group/a5cf62c5-c910-37bf-946b-34057e0343ea/front-250",
+   "tags": "dance, breakbeat"
+  },
+  {
+   "artist": "Danny Byrd",
+   "album": "Supersized",
+   "year": "2008",
+   "sim": 0.339,
+   "cover": "https://coverartarchive.org/release-group/a14b52e0-eb1d-3542-b8fc-d8f77aaea58d/front-250",
+   "tags": "drum and bass, uk garage, liquid funk, drum n bass, happy, drum  bass, garage, electronica"
+  },
+  {
+   "artist": "The Algorithm",
+   "album": "Trojans",
+   "year": "2012",
+   "sim": 0.337,
+   "cover": "https://coverartarchive.org/release-group/57968677-1bc2-4ca5-9efb-3ce9986e70a5/front-250",
+   "tags": "trance music, dubstep"
+  },
+  {
+   "artist": "Squarepusher",
+   "album": "Conumber E:P",
+   "year": "1995",
+   "sim": 0.334,
+   "cover": "https://coverartarchive.org/release-group/5e2b5f10-48d9-3094-839c-c1ec0e9733bf/front-250",
+   "tags": "breakbeat, ambient music, idm, electronica, experimental, drum and bass, drum n bass, ambient"
+  },
+  {
+   "artist": "Shystie",
+   "album": "Pink Mist",
+   "year": "2013",
+   "sim": 0.334,
+   "cover": "https://coverartarchive.org/release-group/b2c7bddb-e775-480b-89ee-23e7f55796b3/front-250",
+   "tags": "uk garage, hip hop music, grime, rap, uk grime, female vocalist, hip hop, great britain"
+  },
+  {
+   "artist": "Modestep",
+   "album": "Evolution Theory",
+   "year": "2013",
+   "sim": 0.334,
+   "cover": "https://coverartarchive.org/release-group/7e02c366-6719-4af7-81a3-48936d90f527/front-250",
+   "tags": "dubstep, hard rock"
+  },
+  {
+   "artist": "The Prodigy",
+   "album": "Experience",
+   "year": "1992",
+   "sim": 0.333,
+   "cover": "https://coverartarchive.org/release-group/a3f046a8-8edd-3b8c-bb51-112950b0839c/front-250",
+   "tags": "techno, electronica, big beat, breakbeat, rave, dance, industrial, electro"
+  },
+  {
+   "artist": "Borgore",
+   "album": "Gorestep Vol.1.1",
+   "year": "2009",
+   "sim": 0.326,
+   "cover": "https://coverartarchive.org/release-group/8b2a2c58-46f6-4c53-86e9-0873d3cd35e5/front-250",
+   "tags": "dubstep, electronica"
+  }
+ ]
+}

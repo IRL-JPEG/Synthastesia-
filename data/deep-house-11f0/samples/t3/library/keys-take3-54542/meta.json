@@ -1,0 +1,16 @@
+{
+ "name": "keys-take3-54542",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, a single keyboard note one-shot, played once and then silence. Sound source: a warm Rhodes electric piano with soft tremolo and jazzy minor-ninth chords, recorded through a tape-saturated chorus, intimate. It is one short note on the pitch E. Production: Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "3",
+ "seed": "1754143725",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "keys",
+ "take": 3,
+ "seconds": 5.2,
+ "credits": 8,
+ "job": "5b98e8db24ea8dd4b72fa1b9f0a57da513583aa5b1c5256f486318789a20f1fe"
+}

@@ -1,0 +1,16 @@
+{
+ "name": "keys-take1-51970",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, a single keyboard note one-shot, played once and then silence. Sound source: a dub techno chord stab from a Roland Juno-106 or an electric piano, with tape delay and spring reverb, minor 7th voicing, dull and muted. It is one short note on the pitch E. Production: In the style of dark minimal techno and dubstep: Burial, Shackleton, Pinch, early DMZ. 1990s rave-era hardware sound: sampled breaks and an E-mu SP-1200 or Akai S950 grit, 909 and 808 drum machines, tape saturation, spring and plate reverb with huge concrete-hall decay, dub-style delay throws, dark low-passed filtering, dry close sounds against a wide wet room tail.. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "3",
+ "seed": "83243389",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "keys",
+ "take": 1,
+ "seconds": 4.7,
+ "credits": 8,
+ "job": "276eb51a9ef479d6df9a10ddfe97951613cdee6bc644d96396e77d576fe8dcb5"
+}

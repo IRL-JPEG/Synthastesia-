@@ -1,0 +1,42 @@
+{
+ "t1": {
+  "v": 1,
+  "s": "samples",
+  "m": false,
+  "so": false,
+  "base": "synth",
+  "vk": "c1dd51f0:02edef07"
+ },
+ "t2": {
+  "v": 1,
+  "s": "samples",
+  "m": false,
+  "so": false,
+  "base": "inst:synth_bass_2",
+  "vk": "c1dd51f0:02edef07"
+ },
+ "t3": {
+  "v": 1,
+  "s": "samples",
+  "m": false,
+  "so": false,
+  "base": "inst:electric_piano_2",
+  "vk": "c1dd51f0:02edef07"
+ },
+ "t4": {
+  "v": 1,
+  "s": "samples",
+  "m": false,
+  "so": false,
+  "base": "inst:voice_oohs",
+  "vk": "c1dd51f0:02edef07"
+ },
+ "t5": {
+  "v": 1,
+  "s": "samples",
+  "m": false,
+  "so": false,
+  "base": "inst:string_ensemble_1",
+  "vk": "c1dd51f0:02edef07"
+ }
+}

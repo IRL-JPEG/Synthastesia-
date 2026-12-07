@@ -1,0 +1,16 @@
+{
+ "name": "keys-take2-82669",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, a single keyboard note one-shot, played once and then silence. Sound source: a Fender Rhodes electric piano through a phaser, French touch. It is one short note on the pitch D#. Production: French touch: sampled from a late-1970s disco record, low-pass filtered, side-chain pumped, warm tape saturation, a little vinyl crackle. Isolated sample for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "3",
+ "seed": "3030421095",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "keys",
+ "take": 2,
+ "seconds": 3.4,
+ "credits": 8,
+ "job": "4799ae4a7a2793b75e5309e46ad5c8f07c084c9cbd8d5b9ee360eb704af02a5e"
+}

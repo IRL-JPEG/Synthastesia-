@@ -1,0 +1,10 @@
+# Optional: cover search (CLIP) and the WASABI artist search (wsim-tools).
+# Do NOT use wsim-tools' own requirements.txt: its pins (numpy<2, transformers<4.47) have no wheels for
+# Python 3.13/3.14, so pip tries to compile tokenizers from Rust and fails. It runs fine on current versions.
+# Install torch and torchvision in the SAME command so their versions match.
+torch
+torchvision
+open_clip_torch
+sentence-transformers
+pandas
+pyarrow

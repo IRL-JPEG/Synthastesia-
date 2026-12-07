@@ -1,0 +1,16 @@
+{
+ "name": "crash-take3-35472",
+ "endpoint": "stable-audio/text-to-audio",
+ "prompt": "TrackType: SFX, 4 different crash cymbal one-shots played one at a time, each followed by a second of silence. Sound source: a distant, soft, reversed crash cymbal with a long airy tail through a big hall reverb. Each is one splash that fades. Production: Clean modern studio production with a 1990s-to-2010s hybrid feel: sampled vintage drum breaks and 909/808 machines, soft tape-like saturation, short natural room reverb with long airy, high-ceilinged plate tails on pads and vocals, lots of space between sounds, gentle low-pass filtering, tight controlled sub.. Isolated samples for a sampler, no music, no rhythm, no other instruments.",
+ "duration": "4",
+ "seed": "1081053311",
+ "steps": "8",
+ "cfg_scale": "7.0",
+ "output_format": "wav",
+ "model": "stable-audio-3",
+ "voice": "crash",
+ "take": 3,
+ "seconds": 5.7,
+ "credits": 8,
+ "job": "6d19f58e881de2fa262047b66a50ae250c0790db7dafb986b6b209cf5cc04c1a"
+}
